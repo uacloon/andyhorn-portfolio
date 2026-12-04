@@ -63,3 +63,18 @@ body.home{--paper:#f3f3ef;--ink:#1c201e;--muted:#4a514d;--line:#cacfc8;--moss:#4
  .home .workflow-note{text-align:left}
 }
 @media(max-width:370px){.home header .wrap{width:calc(100% - 1.55rem);gap:.4rem}.home header nav{gap:.5rem}.home header nav a{font-size:.78rem}.home header .brand{font-size:.94rem}}
+
+/* A separate offer, with the example, first step and proof in reading order. */
+.home .custom-apps{background:#edf1eb;scroll-margin-top:1rem}
+.home .custom-apps-grid{display:grid;grid-template-columns:minmax(0,.84fr) minmax(0,1fr);gap:clamp(2rem,8vw,7rem);align-items:start}
+.home .custom-apps h2{font:680 clamp(2.3rem,5.2vw,4.15rem)/.99 var(--display);letter-spacing:-.063em;max-width:15ch}
+.home .custom-apps-intro>p:not(.eyebrow){max-width:39ch;margin-top:1rem;color:var(--moss)}
+.home .custom-apps-intro .button{margin-top:1.3rem}
+.home .custom-apps-cards{display:grid;gap:.7rem;min-width:0}
+.home .custom-apps-cards>section{background:#f8faf6;border:1px solid #d5dfd3;border-radius:.7rem;padding:clamp(1rem,2.5vw,1.55rem)}
+.home .custom-apps-cards>section.custom-apps-case{background:#e0e9dc}
+.home .custom-apps-cards h3{font-size:clamp(1.2rem,2.3vw,1.58rem);letter-spacing:-.032em;line-height:1.14}
+.home .custom-apps-cards .eyebrow{margin-bottom:.45rem}
+.home .custom-apps-cards p:not(.eyebrow){margin-top:.45rem;color:#425146}
+.home .custom-apps-case a{display:inline-flex;min-height:44px;align-items:center;margin-top:.3rem;font-weight:700}
+@media(max-width:760px){.home .custom-apps-grid{grid-template-columns:minmax(0,1fr);gap:1.65rem}.home .custom-apps h2{max-width:19ch}}

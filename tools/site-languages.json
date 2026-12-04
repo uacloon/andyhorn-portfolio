@@ -6,7 +6,7 @@
       "name": "English",
       "menu": "Language",
       "subject": "Automation project",
-      "service": "AI workflow automation for small businesses"
+      "service": "AI workflow automation and custom web apps for small businesses"
     },
     {
       "tag": "ru",
@@ -14,7 +14,7 @@
       "name": "Русский",
       "menu": "Язык сайта",
       "subject": "Проект автоматизации",
-      "service": "ИИ-автоматизация процессов для малого бизнеса"
+      "service": "ИИ-автоматизация и разработка веб-приложений для малого бизнеса"
     },
     {
       "tag": "cnr",
@@ -22,7 +22,7 @@
       "name": "Crnogorski",
       "menu": "Jezik sajta",
       "subject": "Projekat automatizacije",
-      "service": "AI automatizacija procesa za mala preduzeća"
+      "service": "AI automatizacija i razvoj veb aplikacija za mala preduzeća"
     },
     {
       "tag": "uk",
@@ -30,7 +30,7 @@
       "name": "Українська",
       "menu": "Мова сайту",
       "subject": "Проєкт автоматизації",
-      "service": "ШІ-автоматизація процесів для малого бізнесу"
+      "service": "ШІ-автоматизація та розробка вебзастосунків для малого бізнесу"
     },
     {
       "tag": "de",
@@ -38,7 +38,7 @@
       "name": "Deutsch",
       "menu": "Website-Sprache",
       "subject": "Automatisierungsprojekt",
-      "service": "KI-Prozessautomatisierung für kleine Unternehmen"
+      "service": "KI-Automatisierung und individuelle Web-Apps für kleine Unternehmen"
     }
   ],
   "copy": {
@@ -821,6 +821,114 @@
       "cnr": "Nazad na početnu stranicu",
       "uk": "На головну Andy Horn",
       "de": "Zurück zu Andy Horn"
+    },
+    "Custom development": {
+      "ru": "Разработка на заказ",
+      "cnr": "Razvoj po mjeri",
+      "uk": "Розробка на замовлення",
+      "de": "Individuelle Entwicklung"
+    },
+    "Custom web apps for small businesses": {
+      "ru": "Веб-приложения под процессы бизнеса",
+      "cnr": "Veb aplikacije po mjeri malih preduzeća",
+      "uk": "Вебзастосунки під процеси бізнесу",
+      "de": "Individuelle Web-Apps für kleine Unternehmen"
+    },
+    "When spreadsheets, chats and off-the-shelf tools no longer fit the way your team works, I build a web app around that process.": {
+      "ru": "Когда таблиц, чатов и готовых сервисов уже не хватает, я разрабатываю веб-приложение под то, как работает ваша команда.",
+      "cnr": "Kada tabele, poruke i gotovi alati više ne odgovaraju načinu rada vašeg tima, pravim veb aplikaciju prilagođenu tom procesu.",
+      "uk": "Коли таблиць, чатів і готових сервісів уже недостатньо, я розробляю вебзастосунок під те, як працює ваша команда.",
+      "de": "Wenn Tabellen, Chats und Standardsoftware nicht mehr zur Arbeitsweise Ihres Teams passen, entwickle ich eine Web-App für Ihren Ablauf."
+    },
+    "01 · Example": {
+      "ru": "01 · Пример",
+      "cnr": "01 · Primjer",
+      "uk": "01 · Приклад",
+      "de": "01 · Beispiel"
+    },
+    "A job board for an auto repair shop": {
+      "ru": "Рабочий экран для автосервиса",
+      "cnr": "Radni pregled za autoservis",
+      "uk": "Робочий екран для автосервісу",
+      "de": "Auftragsübersicht für eine Autowerkstatt"
+    },
+    "See which cars are in the shop, the stage of each repair, who is responsible and who is on shift.": {
+      "ru": "На одном экране видно, какие машины сейчас в работе, на каком этапе ремонт, кто отвечает за заказ и кто на смене.",
+      "cnr": "Na jednom ekranu vidite koja su vozila u radionici, u kojoj je fazi svaka popravka, ko je zadužen i ko je u smjeni.",
+      "uk": "На одному екрані видно, які авто зараз у роботі, на якому етапі ремонт, хто відповідає за замовлення і хто на зміні.",
+      "de": "Auf einem Bildschirm sehen Sie, welche Fahrzeuge in der Werkstatt sind, wie weit die Reparatur ist, wer den Auftrag betreut und wer gerade Schicht hat."
+    },
+    "02 · Where we start": {
+      "ru": "02 · С чего начать",
+      "cnr": "02 · Od čega počinjemo",
+      "uk": "02 · Із чого починаємо",
+      "de": "02 · So starten wir"
+    },
+    "One workflow your team uses every day": {
+      "ru": "Один процесс, которым команда пользуется каждый день",
+      "cnr": "Jedan proces koji tim koristi svakog dana",
+      "uk": "Один процес, яким команда користується щодня",
+      "de": "Ein Ablauf, den Ihr Team täglich nutzt"
+    },
+    "We agree on what to track, who needs access and what the first version should do. Then we test it with your team before adding more.": {
+      "ru": "Договариваемся, что нужно отслеживать, кому нужен доступ и что должно работать в первой версии. Проверяем её с вашей командой, а затем решаем, что добавить.",
+      "cnr": "Dogovaramo se šta treba pratiti, kome treba pristup i šta prva verzija treba da radi. Testiramo je sa vašim timom prije nego što dodamo nove funkcije.",
+      "uk": "Домовляємося, що потрібно відстежувати, кому потрібен доступ і що має працювати в першій версії. Перевіряємо її з вашою командою, а потім вирішуємо, що додати.",
+      "de": "Wir klären, was erfasst werden soll, wer Zugriff braucht und was die erste Version leisten muss. Wir testen sie mit Ihrem Team, bevor wir weitere Funktionen ergänzen."
+    },
+    "03 · A working product": {
+      "ru": "03 · Работающий продукт",
+      "cnr": "03 · Proizvod u upotrebi",
+      "uk": "03 · Робочий продукт",
+      "de": "03 · Ein Produkt im Einsatz"
+    },
+    "ParfOS brings customers, sales and stock together for my own perfume decant business.": {
+      "ru": "В ParfOS я объединил клиентов, продажи и склад для своего сервиса распива парфюмерии.",
+      "cnr": "U ParfOS-u sam povezao klijente, prodaju i zalihe za svoj servis za prodaju dekanta parfema.",
+      "uk": "У ParfOS я об’єднав клієнтів, продажі та склад для свого сервісу розпиву парфумів.",
+      "de": "ParfOS verbindet Kunden, Verkäufe und Lagerbestand für mein eigenes Geschäft mit Parfümabfüllungen."
+    },
+    "See how ParfOS works": {
+      "ru": "Посмотреть, как работает ParfOS",
+      "cnr": "Pogledajte kako radi ParfOS",
+      "uk": "Подивитися, як працює ParfOS",
+      "de": "ParfOS kennenlernen"
+    },
+    "Discuss your app": {
+      "ru": "Обсудить ваше приложение",
+      "cnr": "Razgovarajmo o vašoj aplikaciji",
+      "uk": "Обговорити ваш застосунок",
+      "de": "Über Ihre App sprechen"
+    },
+    "Custom apps": {
+      "ru": "Веб-приложения",
+      "cnr": "Veb aplikacije",
+      "uk": "Вебзастосунки",
+      "de": "Individuelle Apps"
+    },
+    "What would you like to build or automate?": {
+      "ru": "Что вы хотите разработать или автоматизировать?",
+      "cnr": "Šta želite da napravite ili automatizujete?",
+      "uk": "Що ви хочете розробити або автоматизувати?",
+      "de": "Was möchten Sie entwickeln oder automatisieren?"
+    },
+    "Tell me what your team does today, which tools you use and what you’d like to improve. Please don’t send passwords or customer records.": {
+      "ru": "Расскажите, как сейчас работает команда, какими инструментами пользуется и что вы хотите улучшить. Пожалуйста, не присылайте пароли или данные клиентов.",
+      "cnr": "Recite mi kako vaš tim sada radi, koje alate koristi i šta želite da poboljšate. Molim vas, ne šaljite lozinke ni podatke o klijentima.",
+      "uk": "Розкажіть, як зараз працює команда, якими інструментами користується і що ви хочете поліпшити. Будь ласка, не надсилайте паролі чи дані клієнтів.",
+      "de": "Beschreiben Sie, wie Ihr Team heute arbeitet, welche Tools Sie nutzen und was Sie verbessern möchten. Bitte senden Sie keine Passwörter oder Kundendaten."
+    },
+    "AI automation and custom web apps for small businesses. Automate CRM follow-ups and reminders, or build an app for jobs, schedules, sales and stock.": {
+      "ru": "ИИ-автоматизация и веб-приложения для малого бизнеса: работа с CRM и напоминания либо отдельная система для заказов, смен, продаж и склада.",
+      "cnr": "AI automatizacija i veb aplikacije za mala preduzeća: CRM i podsjetnici ili aplikacija po mjeri za radne naloge, smjene, prodaju i zalihe.",
+      "uk": "ШІ-автоматизація та вебзастосунки для малого бізнесу: робота з CRM і нагадування або окрема система для замовлень, змін, продажів і складу.",
+      "de": "KI-Automatisierung und individuelle Web-Apps für kleine Unternehmen: CRM und Erinnerungen oder Aufträge, Schichten, Verkäufe und Lager in einer App."
+    },
+    "Automate the tools you already use, or build a web app around the way your business works.": {
+      "ru": "Автоматизируйте привычные инструменты или создайте приложение под процессы своего бизнеса.",
+      "cnr": "Automatizujte alate koje već koristite ili napravite aplikaciju prilagođenu načinu rada vašeg preduzeća.",
+      "uk": "Автоматизуйте звичні інструменти або створіть застосунок під процеси свого бізнесу.",
+      "de": "Automatisieren Sie Ihre vorhandenen Tools oder lassen Sie eine Web-App für Ihre betrieblichen Abläufe entwickeln."
     }
   }
 }
