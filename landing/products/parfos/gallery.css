@@ -1,0 +1,28 @@
+/* Mobile product photography, without changing the original screen layout. */
+.parfos-gallery-intro{display:flex;align-items:end;justify-content:space-between;gap:1.5rem;margin-bottom:2rem}
+.parfos-gallery-intro h2{font-size:clamp(2.25rem,5vw,4rem);line-height:1.04;letter-spacing:-.055em}
+.parfos-gallery-intro>p{max-width:32ch;margin:0}
+.parfos-gallery .parfos-kicker{margin:0 0 .65rem;font:700 .75rem/1.4 var(--mono,monospace);letter-spacing:.085em;text-transform:uppercase;color:#405047}
+.parfos-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(.85rem,2.8vw,2rem);row-gap:clamp(1.8rem,5vw,3.25rem)}
+.parfos-screen{min-width:0;margin:0;scroll-margin-top:1.25rem}
+.parfos-stage{display:grid;place-items:center;aspect-ratio:4/5;background:radial-gradient(ellipse at 52% 20%,#f0f0e8,#e3e7df 73%,#dbe0d6);border:1px solid #d7ddd3;border-radius:1rem;padding:clamp(.72rem,2.6vw,1.65rem)}
+.parfos-screen:nth-child(3n+2) .parfos-stage{background:radial-gradient(ellipse at 54% 15%,#f6f1e8,#eae4d8 70%,#e4ddcf);border-color:#e1dacd}
+.parfos-screen:nth-child(3n+3) .parfos-stage{background:radial-gradient(ellipse at 50% 25%,#eef0eb,#e0e6e1 75%,#d9e1da)}
+.parfos-phone{display:block;position:relative;width:56%;max-width:16rem;border:1px solid #686d66;border-radius:11%/5%;padding:clamp(3px,.55vw,7px);background:#1d211e;box-shadow:0 0 0 1px #2228,0 18px 26px -14px #28332d89;text-decoration:none}
+.parfos-phone img{display:block;width:100%;height:auto;border-radius:8.5%/4%;background:#f4f1ea}
+.parfos-phone::after{position:absolute;content:"";width:25%;aspect-ratio:4.3;top:2.25%;left:50%;transform:translateX(-50%);background:#171b18;border-radius:99px;pointer-events:none}
+.parfos-phone:focus-visible{outline:3px solid #304f3c;outline-offset:5px}
+.parfos-screen figcaption{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.75rem;padding:1.1rem .1rem 1.12rem;border-bottom:1px solid #cbd4ca}
+.parfos-index{font:700 .74rem/1.7 var(--mono,monospace);color:#5b6e60;margin-top:.2rem}
+.parfos-screen h3{font-size:clamp(1.1rem,2vw,1.35rem);line-height:1.2;letter-spacing:-.025em}
+.parfos-screen figcaption p{font-size:.94rem;line-height:1.5;margin-top:.35rem}
+.parfos-assistant{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-top:clamp(2.5rem,6vw,5rem);padding:clamp(1.15rem,4vw,2.2rem);background:#eef2eb;border:1px solid #d6dfd5;border-radius:1rem}
+.parfos-assistant h3{font-size:clamp(1.5rem,4vw,2.15rem);letter-spacing:-.04em;line-height:1.14}
+.parfos-assistant .product-link{gap:.45em;flex-shrink:0;margin:0}
+@media(max-width:920px){.parfos-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:570px){
+  .parfos-gallery-intro{display:block;margin-bottom:1.4rem}.parfos-gallery-intro>p{margin-top:.6rem}
+  .parfos-grid{grid-template-columns:minmax(0,1fr);row-gap:1.5rem}
+  .parfos-stage{max-height:36rem}.parfos-phone{width:58%;max-width:14.5rem}
+  .parfos-assistant{display:block}.parfos-assistant .product-link{margin-top:.55rem}
+}
