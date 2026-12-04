@@ -1,0 +1,826 @@
+{
+  "languages": [
+    {
+      "tag": "en",
+      "prefix": "",
+      "name": "English",
+      "menu": "Language",
+      "subject": "Automation project",
+      "service": "AI workflow automation for small businesses"
+    },
+    {
+      "tag": "ru",
+      "prefix": "ru",
+      "name": "Русский",
+      "menu": "Язык сайта",
+      "subject": "Проект автоматизации",
+      "service": "ИИ-автоматизация процессов для малого бизнеса"
+    },
+    {
+      "tag": "cnr",
+      "prefix": "me",
+      "name": "Crnogorski",
+      "menu": "Jezik sajta",
+      "subject": "Projekat automatizacije",
+      "service": "AI automatizacija procesa za mala preduzeća"
+    },
+    {
+      "tag": "uk",
+      "prefix": "uk",
+      "name": "Українська",
+      "menu": "Мова сайту",
+      "subject": "Проєкт автоматизації",
+      "service": "ШІ-автоматизація процесів для малого бізнесу"
+    },
+    {
+      "tag": "de",
+      "prefix": "de",
+      "name": "Deutsch",
+      "menu": "Website-Sprache",
+      "subject": "Automatisierungsprojekt",
+      "service": "KI-Prozessautomatisierung für kleine Unternehmen"
+    }
+  ],
+  "copy": {
+    "AI Automation for Small Businesses | Andy Horn": {
+      "ru": "ИИ-автоматизация для малого бизнеса | Andy Horn",
+      "cnr": "AI automatizacija za mala preduzeća | Andy Horn",
+      "uk": "ШІ-автоматизація для малого бізнесу | Andy Horn",
+      "de": "KI-Automatisierung für kleine Unternehmen | Andy Horn"
+    },
+    "Skip to content": {
+      "ru": "Перейти к содержанию",
+      "cnr": "Pređi na sadržaj",
+      "uk": "Перейти до вмісту",
+      "de": "Zum Inhalt springen"
+    },
+    "Services": {
+      "ru": "Услуги",
+      "cnr": "Usluge",
+      "uk": "Послуги",
+      "de": "Leistungen"
+    },
+    "Products": {
+      "ru": "Продукты",
+      "cnr": "Proizvodi",
+      "uk": "Продукти",
+      "de": "Produkte"
+    },
+    "Contact": {
+      "ru": "Контакты",
+      "cnr": "Kontakt",
+      "uk": "Контакти",
+      "de": "Kontakt"
+    },
+    "AI Business Solutions and Automation Consultant": {
+      "ru": "Консультант по ИИ-решениям и автоматизации бизнеса",
+      "cnr": "Konsultant za AI rješenja i automatizaciju poslovanja",
+      "uk": "Консультант із ШІ-рішень та автоматизації бізнесу",
+      "de": "Berater für KI-Lösungen und Automatisierung"
+    },
+    "AI automation": {
+      "ru": "ИИ-автоматизация",
+      "cnr": "AI automatizacija",
+      "uk": "ШІ-автоматизація",
+      "de": "KI-Automatisierung"
+    },
+    "for small businesses": {
+      "ru": "для малого бизнеса",
+      "cnr": "za mala preduzeća",
+      "uk": "для малого бізнесу",
+      "de": "für kleine Unternehmen"
+    },
+    "Automate lead capture, CRM follow-ups and appointment reminders. Keep the forms, calendars and apps your team already uses.": {
+      "ru": "Автоматизируйте сбор заявок, повторные обращения через CRM и напоминания о встречах. Продолжайте пользоваться привычными формами, календарями и приложениями.",
+      "cnr": "Automatizujte prikupljanje upita, naknadni kontakt kroz CRM i podsjetnike za sastanke. Zadržite formulare, kalendare i aplikacije koje vaš tim već koristi.",
+      "uk": "Автоматизуйте збір заявок, повторні звернення через CRM і нагадування про зустрічі. Користуйтеся звичними формами, календарями та застосунками.",
+      "de": "Erfassen Sie Anfragen automatisch, fassen Sie im CRM nach und erinnern Sie Kunden an Termine. Ihre bestehenden Formulare, Kalender und Apps bleiben im Einsatz."
+    },
+    "Discuss a workflow": {
+      "ru": "Обсудить задачу",
+      "cnr": "Razgovarajmo o vašem procesu",
+      "uk": "Обговорити завдання",
+      "de": "Über Ihren Prozess sprechen"
+    },
+    "See what I automate": {
+      "ru": "Что я автоматизирую",
+      "cnr": "Pogledajte šta automatizujem",
+      "uk": "Що я автоматизую",
+      "de": "Sehen, was ich automatisiere"
+    },
+    "Illustrative workflow": {
+      "ru": "Пример автоматизации",
+      "cnr": "Primjer automatizacije",
+      "uk": "Приклад автоматизації",
+      "de": "Beispielablauf"
+    },
+    "From inquiry to appointment": {
+      "ru": "От заявки до встречи",
+      "cnr": "Od upita do sastanka",
+      "uk": "Від заявки до зустрічі",
+      "de": "Von der Anfrage zum Termin"
+    },
+    "Capture": {
+      "ru": "Принять заявку",
+      "cnr": "Prijem upita",
+      "uk": "Прийняти заявку",
+      "de": "Erfassen"
+    },
+    "Website form submitted": {
+      "ru": "Клиент отправил форму на сайте",
+      "cnr": "Poslat je formular sa sajta",
+      "uk": "Клієнт надіслав форму на сайті",
+      "de": "Anfrage über das Webformular"
+    },
+    "A new inquiry comes in.": {
+      "ru": "Поступает новая заявка.",
+      "cnr": "Stiže novi upit.",
+      "uk": "Надходить нова заявка.",
+      "de": "Eine neue Anfrage geht ein."
+    },
+    "Route": {
+      "ru": "Передать в CRM",
+      "cnr": "Slanje u CRM",
+      "uk": "Передати до CRM",
+      "de": "Weiterleiten"
+    },
+    "Contact added to the CRM": {
+      "ru": "Контакт добавлен в CRM",
+      "cnr": "Kontakt je dodat u CRM",
+      "uk": "Контакт додано до CRM",
+      "de": "Kontakt im CRM angelegt"
+    },
+    "The right person on your team is notified.": {
+      "ru": "Ответственный сотрудник получает уведомление.",
+      "cnr": "Član tima zadužen za upit dobija obavještenje.",
+      "uk": "Відповідальний член команди отримує сповіщення.",
+      "de": "Die zuständige Person in Ihrem Team wird benachrichtigt."
+    },
+    "Follow up": {
+      "ru": "Напомнить",
+      "cnr": "Podsjetnik",
+      "uk": "Нагадати",
+      "de": "Erinnern"
+    },
+    "Appointment reminder sent": {
+      "ru": "Отправлено напоминание о встрече",
+      "cnr": "Poslat je podsjetnik za sastanak",
+      "uk": "Надіслано нагадування про зустріч",
+      "de": "Terminerinnerung versendet"
+    },
+    "The client gets a reminder after booking.": {
+      "ru": "Клиент получает напоминание после записи.",
+      "cnr": "Klijent dobija podsjetnik nakon zakazivanja.",
+      "uk": "Клієнт отримує нагадування після запису.",
+      "de": "Nach der Buchung erhält der Kunde eine Erinnerung."
+    },
+    "Your existing tools, connected.": {
+      "ru": "Ваши привычные инструменты работают вместе.",
+      "cnr": "Alati koje već koristite sada rade zajedno.",
+      "uk": "Ваші звичні інструменти працюють разом.",
+      "de": "Ihre vorhandenen Tools arbeiten zusammen."
+    },
+    "What I can automate for you": {
+      "ru": "Что я могу для вас автоматизировать",
+      "cnr": "Šta mogu automatizovati za vas",
+      "uk": "Що я можу для вас автоматизувати",
+      "de": "Was ich für Sie automatisieren kann"
+    },
+    "Lead capture, CRM follow-ups and appointment reminders": {
+      "ru": "Сбор заявок, повторные обращения через CRM и напоминания о встречах",
+      "cnr": "Prikupljanje upita, naknadni kontakt kroz CRM i podsjetnici za sastanke",
+      "uk": "Збір заявок, повторні звернення через CRM і нагадування про зустрічі",
+      "de": "Anfragen erfassen, im CRM nachfassen und an Termine erinnern"
+    },
+    "Send website form submissions to your CRM, notify the right person and follow up when a lead hasn’t booked. Set up booking confirmations and reminders in the calendar you already use.": {
+      "ru": "Настрою передачу заявок с сайта в CRM, уведомления ответственному сотруднику и повторный контакт, если клиент ещё не записался. Подключу подтверждения и напоминания в календаре, которым вы уже пользуетесь.",
+      "cnr": "Povezaću formulare sa vašim CRM-om, obavijestiti zaduženu osobu i podesiti naknadni kontakt ako klijent još nije zakazao termin. Potvrde i podsjetnike podesiću u kalendaru koji već koristite.",
+      "uk": "Налаштую передачу заявок із сайту до CRM, сповіщення відповідальній особі й повторний контакт, якщо клієнт ще не записався. Додам підтвердження й нагадування до календаря, яким ви вже користуєтеся.",
+      "de": "Übertragen Sie Webanfragen ins CRM, benachrichtigen Sie die zuständige Person und fassen Sie nach, wenn ein Interessent noch nicht gebucht hat. Ich richte Bestätigungen und Erinnerungen in Ihrem bestehenden Kalender ein."
+    },
+    "Example:": {
+      "ru": "Пример:",
+      "cnr": "Primjer:",
+      "uk": "Приклад:",
+      "de": "Beispiel:"
+    },
+    "Website form to HubSpot, then a Calendly reminder once the appointment is booked.": {
+      "ru": "Заявка с сайта попадает в HubSpot, а после записи Calendly отправляет напоминание.",
+      "cnr": "Upit sa sajta stiže u HubSpot, a Calendly šalje podsjetnik kada se termin zakaže.",
+      "uk": "Заявка із сайту потрапляє до HubSpot, а після запису Calendly надсилає нагадування.",
+      "de": "Das Webformular sendet die Anfrage an HubSpot. Nach der Buchung verschickt Calendly eine Erinnerung."
+    },
+    "Fix n8n, Make or Zapier workflows": {
+      "ru": "Исправление сценариев n8n, Make и Zapier",
+      "cnr": "Popravka automatizacija u n8n, Make i Zapieru",
+      "uk": "Виправлення сценаріїв n8n, Make і Zapier",
+      "de": "Workflows in n8n, Make oder Zapier reparieren"
+    },
+    "If an automation stopped running, duplicates contacts or drops notifications, I can trace what broke, repair the affected workflow and test it with sample records.": {
+      "ru": "Если сценарий перестал запускаться, дублирует контакты или не отправляет уведомления, я найду причину, исправлю его и проверю на тестовых данных.",
+      "cnr": "Ako je automatizacija prestala da radi, duplira kontakte ili propušta obavještenja, pronaći ću uzrok, otkloniti problem i testirati proces na probnim podacima.",
+      "uk": "Якщо сценарій перестав запускатися, дублює контакти або не надсилає сповіщень, я знайду причину, виправлю його й перевірю на тестових даних.",
+      "de": "Wenn eine Automatisierung nicht mehr läuft, Kontakte doppelt anlegt oder Benachrichtigungen auslässt, finde ich die Ursache, repariere den Workflow und teste ihn mit Beispieldaten."
+    },
+    "Fix a Zap that creates a duplicate contact each time a form is submitted.": {
+      "ru": "Исправить Zap, который создаёт дубликат контакта при каждой отправке формы.",
+      "cnr": "Popraviti Zap koji pravi duplikat kontakta pri svakom slanju formulara.",
+      "uk": "Виправити Zap, який створює дублікат контакту під час кожного надсилання форми.",
+      "de": "Einen Zap reparieren, der bei jeder Formularanfrage einen doppelten Kontakt anlegt."
+    },
+    "Extract PDF invoice data to Google Sheets": {
+      "ru": "Перенос данных из PDF-счетов в Google Sheets",
+      "cnr": "Prenos podataka iz PDF faktura u Google Sheets",
+      "uk": "Перенесення даних із PDF-рахунків до Google Sheets",
+      "de": "PDF-Rechnungsdaten nach Google Sheets übertragen"
+    },
+    "Pull the fields you need from recurring PDF invoices or email attachments and put them in Google Sheets. Flag missing or unusual values for a person to review.": {
+      "ru": "Извлеку нужные поля из PDF-счетов или вложений в письмах и перенесу их в Google Sheets. Пропуски и необычные значения отмечу для ручной проверки.",
+      "cnr": "Izvući ću potrebna polja iz PDF faktura ili priloga u e-pošti i prenijeti ih u Google Sheets. Nedostajuće ili neuobičajene vrijednosti označiću za ručnu provjeru.",
+      "uk": "Витягну потрібні поля з PDF-рахунків або вкладень у листах і перенесу їх до Google Sheets. Пропуски та незвичні значення позначу для ручної перевірки.",
+      "de": "Ich lese die benötigten Felder aus wiederkehrenden PDF-Rechnungen oder E-Mail-Anhängen aus und übertrage sie in Google Sheets. Fehlende oder auffällige Werte werden für eine manuelle Prüfung markiert."
+    },
+    "Read supplier, invoice number, date and total from PDFs arriving in Gmail.": {
+      "ru": "Извлечь поставщика, номер счёта, дату и сумму из PDF, которые приходят в Gmail.",
+      "cnr": "Izvući dobavljača, broj fakture, datum i ukupan iznos iz PDF dokumenata koji stižu u Gmail.",
+      "uk": "Витягти постачальника, номер рахунку, дату й суму з PDF, які надходять у Gmail.",
+      "de": "Lieferant, Rechnungsnummer, Datum und Gesamtbetrag aus PDFs in Gmail auslesen."
+    },
+    "How it works": {
+      "ru": "Как мы работаем",
+      "cnr": "Kako sarađujemo",
+      "uk": "Як ми працюємо",
+      "de": "So läuft die Zusammenarbeit ab"
+    },
+    "Start with one workflow": {
+      "ru": "Начнём с одного процесса",
+      "cnr": "Počnimo od jednog procesa",
+      "uk": "Почнімо з одного процесу",
+      "de": "Mit einem Prozess anfangen"
+    },
+    "Show me what happens today.": {
+      "ru": "Покажите, как всё устроено сейчас.",
+      "cnr": "Pokažite mi kako radite danas.",
+      "uk": "Покажіть, як усе працює зараз.",
+      "de": "Zeigen Sie mir, wie es heute läuft."
+    },
+    "Tell me what you do by hand and which apps are involved.": {
+      "ru": "Расскажите, что приходится делать вручную и какими приложениями вы пользуетесь.",
+      "cnr": "Recite mi koje korake radite ručno i koje aplikacije koristite.",
+      "uk": "Розкажіть, що робите вручну та якими застосунками користуєтеся.",
+      "de": "Erklären Sie, welche Schritte Sie manuell erledigen und welche Apps Sie nutzen."
+    },
+    "Agree on what done looks like.": {
+      "ru": "Договоримся о результате.",
+      "cnr": "Dogovorićemo očekivani rezultat.",
+      "uk": "Узгодимо результат.",
+      "de": "Wir vereinbaren das Ziel."
+    },
+    "We define the input, the expected result and what should still go to a person.": {
+      "ru": "Определим, что поступает на вход, что должно получиться и где нужна проверка человеком.",
+      "cnr": "Definisaćemo ulazne podatke, željeni rezultat i šta treba da provjeri osoba iz tima.",
+      "uk": "Визначимо вхідні дані, очікуваний результат і те, що має перевірити людина.",
+      "de": "Wir legen fest, was eingeht, welches Ergebnis Sie brauchen und was ein Mensch prüfen soll."
+    },
+    "Test and hand it over.": {
+      "ru": "Проверю и передам вам готовый сценарий.",
+      "cnr": "Testiraću i predati vam rješenje.",
+      "uk": "Перевірю й передам готовий сценарій.",
+      "de": "Ich teste den Workflow und übergebe ihn."
+    },
+    "I test the workflow on agreed examples and show you how it works.": {
+      "ru": "Протестирую его на согласованных примерах и покажу, как им пользоваться.",
+      "cnr": "Provjeriću ga na dogovorenim primjerima i pokazati vam kako radi.",
+      "uk": "Протестую його на узгоджених прикладах і покажу, як він працює.",
+      "de": "Ich prüfe ihn anhand der vereinbarten Beispiele und zeige Ihnen, wie er funktioniert."
+    },
+    "FAQ": {
+      "ru": "Частые вопросы",
+      "cnr": "Česta pitanja",
+      "uk": "Поширені запитання",
+      "de": "Häufige Fragen"
+    },
+    "Before we start": {
+      "ru": "Перед началом работы",
+      "cnr": "Prije nego što počnemo",
+      "uk": "Перед початком роботи",
+      "de": "Vor dem Start"
+    },
+    "Can you connect a website form to my CRM?": {
+      "ru": "Можно подключить форму на сайте к моей CRM?",
+      "cnr": "Možete li povezati formular na mom sajtu sa CRM-om?",
+      "uk": "Чи можна підключити форму на сайті до моєї CRM?",
+      "de": "Können Sie ein Webformular mit meinem CRM verbinden?"
+    },
+    "Yes, when the form and CRM support a connector or API. The workflow can create or update a contact and notify your team.": {
+      "ru": "Да, если форма и CRM поддерживают интеграцию или API. Можно настроить создание или обновление контакта и уведомление вашей команды.",
+      "cnr": "Da, ako formular i CRM podržavaju integraciju ili API. Automatizacija može da kreira ili ažurira kontakt i obavijesti vaš tim.",
+      "uk": "Так, якщо форма й CRM підтримують інтеграцію або API. Сценарій зможе створювати чи оновлювати контакти та сповіщати команду.",
+      "de": "Ja, wenn das Formular und das CRM eine Integration oder API unterstützen. Der Workflow kann Kontakte anlegen oder aktualisieren und Ihr Team benachrichtigen."
+    },
+    "Do I need to replace my existing tools?": {
+      "ru": "Нужно ли менять привычные инструменты?",
+      "cnr": "Moram li zamijeniti alate koje već koristim?",
+      "uk": "Чи потрібно замінювати звичні інструменти?",
+      "de": "Muss ich meine vorhandenen Tools ersetzen?"
+    },
+    "Usually not. I start with the CRM, forms and calendar you use today and check what your current plans can connect.": {
+      "ru": "Обычно нет. Сначала я посмотрю, какие возможности подключения дают ваши формы, календарь и текущий тариф CRM.",
+      "cnr": "Obično ne. Počinjem od CRM-a, formulara i kalendara koje već koristite i provjeravam šta je moguće povezati uz vaše trenutne pretplate.",
+      "uk": "Зазвичай ні. Спочатку я перевірю, що можна підключити з вашими формами, календарем і поточним тарифом CRM.",
+      "de": "Meistens nicht. Ich beginne mit Ihrem CRM, Ihren Formularen und Ihrem Kalender und prüfe, welche Verbindungen Ihre aktuellen Tarife erlauben."
+    },
+    "Does every workflow need AI?": {
+      "ru": "Нужен ли ИИ для каждого сценария?",
+      "cnr": "Da li je AI potreban za svaki proces?",
+      "uk": "Чи потрібен ШІ для кожного сценарію?",
+      "de": "Braucht jeder Workflow KI?"
+    },
+    "No. Simple rules are often better for reminders and record updates. AI can help read unstructured emails or documents; uncertain results can go to a person.": {
+      "ru": "Нет. Для напоминаний и обновления записей часто лучше подходят простые правила. ИИ полезен при чтении писем и документов, а спорные результаты можно отправлять на проверку человеку.",
+      "cnr": "Ne. Za podsjetnike i ažuriranje zapisa često su bolja jednostavna pravila. AI može pomoći pri čitanju nestrukturisanih poruka i dokumenata, dok nejasne rezultate može provjeriti osoba iz tima.",
+      "uk": "Ні. Для нагадувань і оновлення записів часто краще підходять прості правила. ШІ допомагає читати листи й документи, а сумнівні результати можна передати людині на перевірку.",
+      "de": "Nein. Für Erinnerungen und Aktualisierungen sind einfache Regeln oft besser. KI kann unstrukturierte E-Mails und Dokumente auslesen. Unsichere Ergebnisse kann ein Mensch prüfen."
+    },
+    "Contact Andy Horn": {
+      "ru": "Связаться с Энди Хорном",
+      "cnr": "Kontaktirajte Andyja Horna",
+      "uk": "Зв’язатися з Енді Горном",
+      "de": "Andy Horn kontaktieren"
+    },
+    "What would you like to automate?": {
+      "ru": "Что вы хотите автоматизировать?",
+      "cnr": "Šta biste željeli da automatizujete?",
+      "uk": "Що ви хочете автоматизувати?",
+      "de": "Was möchten Sie automatisieren?"
+    },
+    "Send me the task you repeat, the apps involved and what you’d like to happen instead. Please don’t send passwords or customer records.": {
+      "ru": "Опишите повторяющуюся задачу, приложения, которые вы используете, и желаемый результат. Пожалуйста, не присылайте пароли или данные клиентов.",
+      "cnr": "Opišite zadatak koji ponavljate, aplikacije koje koristite i željeni rezultat. Molim vas, ne šaljite lozinke ni podatke o klijentima.",
+      "uk": "Опишіть повторюване завдання, застосунки, які використовуєте, і бажаний результат. Будь ласка, не надсилайте паролі чи дані клієнтів.",
+      "de": "Beschreiben Sie die wiederkehrende Aufgabe, die beteiligten Apps und das gewünschte Ergebnis. Bitte senden Sie keine Passwörter oder Kundendaten."
+    },
+    "Email Andy": {
+      "ru": "Написать Энди",
+      "cnr": "Pišite Andyju",
+      "uk": "Написати Енді",
+      "de": "Andy per E-Mail schreiben"
+    },
+    "View products": {
+      "ru": "Посмотреть продукты",
+      "cnr": "Pogledajte proizvode",
+      "uk": "Переглянути продукти",
+      "de": "Produkte ansehen"
+    },
+    "AI workflow automation": {
+      "ru": "Автоматизация процессов с ИИ",
+      "cnr": "Automatizacija procesa uz AI",
+      "uk": "Автоматизація процесів із ШІ",
+      "de": "Prozessautomatisierung mit KI"
+    },
+    "Andy Horn helps small businesses automate lead capture, CRM follow-ups and appointment reminders, fix n8n, Make and Zapier workflows, and extract PDF data to Google Sheets.": {
+      "ru": "Энди Хорн помогает малому бизнесу автоматизировать сбор заявок, работу с CRM и напоминания, исправлять сценарии n8n, Make и Zapier и переносить данные из PDF в Google Sheets.",
+      "cnr": "Andy Horn pomaže malim preduzećima da automatizuju upite, naknadni kontakt kroz CRM i podsjetnike, poprave procese u n8n, Make i Zapieru i prenesu podatke iz PDF-a u Google Sheets.",
+      "uk": "Енді Горн допомагає малому бізнесу автоматизувати збір заявок, роботу з CRM і нагадування, виправляти сценарії n8n, Make і Zapier та переносити дані з PDF до Google Sheets.",
+      "de": "Andy Horn hilft kleinen Unternehmen, Anfragen, CRM-Nachfassaktionen und Terminerinnerungen zu automatisieren, n8n-, Make- und Zapier-Workflows zu reparieren und PDF-Daten nach Google Sheets zu übertragen."
+    },
+    "Automate lead capture, CRM follow-ups and appointment reminders without replacing the tools you already use.": {
+      "ru": "Автоматизируйте сбор заявок, работу с CRM и напоминания о встречах без замены привычных инструментов.",
+      "cnr": "Automatizujte upite, naknadni kontakt kroz CRM i podsjetnike za sastanke bez zamjene alata koje već koristite.",
+      "uk": "Автоматизуйте збір заявок, роботу з CRM і нагадування про зустрічі, не замінюючи звичні інструменти.",
+      "de": "Erfassen Sie Anfragen, fassen Sie im CRM nach und erinnern Sie Kunden an Termine, ohne Ihre vorhandenen Tools zu ersetzen."
+    },
+    "Main": {
+      "ru": "Основная навигация",
+      "cnr": "Glavna navigacija",
+      "uk": "Основна навігація",
+      "de": "Hauptnavigation"
+    },
+    "Products | Andy Horn": {
+      "ru": "Продукты | Andy Horn",
+      "cnr": "Proizvodi | Andy Horn",
+      "uk": "Продукти | Andy Horn",
+      "de": "Produkte | Andy Horn"
+    },
+    "Two products built around very different kinds of data: the everyday operations of a perfume business, and the changing rhythm of sleep and activity.": {
+      "ru": "Два продукта для работы с разными данными: повседневными операциями парфюмерного бизнеса и меняющимися ритмами сна и активности.",
+      "cnr": "Dva proizvoda za dvije različite vrste podataka: svakodnevno poslovanje parfimerije i promjenljive ritmove sna i aktivnosti.",
+      "uk": "Два продукти для роботи з різними даними: щоденними операціями парфумерного бізнесу та мінливими ритмами сну й активності.",
+      "de": "Zwei Produkte für sehr unterschiedliche Daten: den Geschäftsalltag im Parfümhandel und die wechselnden Rhythmen von Schlaf und Aktivität."
+    },
+    "Business operations": {
+      "ru": "Управление бизнесом",
+      "cnr": "Poslovni procesi",
+      "uk": "Керування бізнесом",
+      "de": "Betriebsabläufe"
+    },
+    "One workspace for clients, sales and perfume inventory. Built around the way a decant business actually works.": {
+      "ru": "Клиенты, продажи и склад парфюмерии в одном месте. Продукт создан с учётом того, как на практике работает сервис распива.",
+      "cnr": "Klijenti, prodaja i zalihe parfema na jednom mjestu. Prilagođeno stvarnom radu servisa za prodaju dekanta.",
+      "uk": "Клієнти, продажі й запаси парфумів в одному місці. Продукт враховує, як на практиці працює сервіс розпиву.",
+      "de": "Kunden, Verkäufe und Parfümbestände an einem Ort. Entwickelt für die Abläufe im Verkauf von Parfümabfüllungen."
+    },
+    "Explore ParfOS": {
+      "ru": "Подробнее о ParfOS",
+      "cnr": "Istražite ParfOS",
+      "uk": "Докладніше про ParfOS",
+      "de": "ParfOS entdecken"
+    },
+    "Data sonification": {
+      "ru": "Озвучивание данных",
+      "cnr": "Pretvaranje podataka u zvuk",
+      "uk": "Озвучення даних",
+      "de": "Vertonung von Daten"
+    },
+    "An interactive spiral and musical score that make patterns in sleep and activity data easier to explore.": {
+      "ru": "Интерактивная спираль и музыкальная композиция помогают замечать закономерности в данных сна и активности.",
+      "cnr": "Interaktivna spirala i muzička kompozicija olakšavaju prepoznavanje obrazaca u podacima o snu i aktivnosti.",
+      "uk": "Інтерактивна спіраль і музична композиція допомагають помічати закономірності в даних про сон та активність.",
+      "de": "Eine interaktive Spirale und eine musikalische Komposition machen Muster in Schlaf- und Aktivitätsdaten leichter erkennbar."
+    },
+    "Explore Actogram": {
+      "ru": "Подробнее об Actogram",
+      "cnr": "Istražite Actogram",
+      "uk": "Докладніше про Actogram",
+      "de": "Actogram entdecken"
+    },
+    "Products by Andy Horn": {
+      "ru": "Продукты Энди Хорна",
+      "cnr": "Proizvodi Andyja Horna",
+      "uk": "Продукти Енді Горна",
+      "de": "Produkte von Andy Horn"
+    },
+    "Products by Andy Horn: ParfOS for perfume decant operations and Actogram for audiovisual circadian data exploration.": {
+      "ru": "Продукты Энди Хорна: ParfOS для сервиса распива парфюмерии и Actogram для аудиовизуального изучения циркадных ритмов.",
+      "cnr": "Proizvodi Andyja Horna: ParfOS za prodaju dekanta i Actogram za audiovizuelno istraživanje cirkadijalnih ritmova.",
+      "uk": "Продукти Енді Горна: ParfOS для сервісів розпиву парфумів і Actogram для аудіовізуального дослідження циркадних ритмів.",
+      "de": "Produkte von Andy Horn: ParfOS für den Verkauf von Parfümabfüllungen und Actogram zur audiovisuellen Erkundung zirkadianer Daten."
+    },
+    "ParfOS | Andy Horn": {
+      "ru": "ParfOS | Andy Horn",
+      "cnr": "ParfOS | Andy Horn",
+      "uk": "ParfOS | Andy Horn",
+      "de": "ParfOS | Andy Horn"
+    },
+    "All products": {
+      "ru": "Все продукты",
+      "cnr": "Svi proizvodi",
+      "uk": "Усі продукти",
+      "de": "Alle Produkte"
+    },
+    "Operations software": {
+      "ru": "Программа для управления бизнесом",
+      "cnr": "Softver za poslovanje",
+      "uk": "Програма для керування бізнесом",
+      "de": "Software für den Geschäftsalltag"
+    },
+    "A workspace I started building for my own perfume decant business, Essence Parf. It connects the customer, the sale and the stock behind it.": {
+      "ru": "Я начал делать ParfOS для своего сервиса распива Essence Parf. Здесь данные клиентов, продажи и склад связаны между собой.",
+      "cnr": "ParfOS sam počeo da razvijam za svoj servis za prodaju dekanta, Essence Parf. Povezuje klijente, prodaju i stanje zaliha.",
+      "uk": "Я почав створювати ParfOS для власного сервісу розпиву Essence Parf. Тут клієнти, продажі та склад пов’язані між собою.",
+      "de": "Ich habe ParfOS für meinen eigenen Verkauf von Parfümabfüllungen, Essence Parf, entwickelt. Es verbindet Kunden, Verkäufe und Lagerbestand."
+    },
+    "The mobile workspace": {
+      "ru": "Мобильное рабочее пространство",
+      "cnr": "Mobilno radno okruženje",
+      "uk": "Мобільне робоче середовище",
+      "de": "Der mobile Arbeitsplatz"
+    },
+    "Inside ParfOS": {
+      "ru": "Внутри ParfOS",
+      "cnr": "Kako izgleda ParfOS",
+      "uk": "Усередині ParfOS",
+      "de": "Ein Blick in ParfOS"
+    },
+    "Six screens from the working app, shown on iPhone. The screenshots use fictional demo data.": {
+      "ru": "Шесть экранов рабочего приложения на iPhone. Данные на скриншотах вымышленные.",
+      "cnr": "Šest ekrana aplikacije na iPhone-u. Podaci na snimcima ekrana su izmišljeni.",
+      "uk": "Шість екранів робочого застосунку на iPhone. Дані на знімках екрана вигадані.",
+      "de": "Sechs Ansichten der laufenden App auf dem iPhone. Die Screenshots enthalten fiktive Demodaten."
+    },
+    "Dashboard": {
+      "ru": "Дашборд",
+      "cnr": "Kontrolna tabla",
+      "uk": "Панель керування",
+      "de": "Übersicht"
+    },
+    "Recommendations and sales analytics in one view.": {
+      "ru": "Рекомендации и аналитика продаж на одном экране.",
+      "cnr": "Preporuke i analiza prodaje na jednom mjestu.",
+      "uk": "Рекомендації й аналітика продажів на одному екрані.",
+      "de": "Empfehlungen und Verkaufsanalysen an einem Ort."
+    },
+    "Customers": {
+      "ru": "Клиенты",
+      "cnr": "Klijenti",
+      "uk": "Клієнти",
+      "de": "Kunden"
+    },
+    "Find customers and keep their preferences and order history together.": {
+      "ru": "Находите клиентов и храните их предпочтения вместе с историей заказов.",
+      "cnr": "Pronađite klijente i pratite njihove preferencije i istoriju porudžbina.",
+      "uk": "Знаходьте клієнтів і зберігайте їхні вподобання разом з історією замовлень.",
+      "de": "Finden Sie Kunden und behalten Sie ihre Vorlieben und Bestellhistorie im Blick."
+    },
+    "Sales": {
+      "ru": "Продажи",
+      "cnr": "Prodaja",
+      "uk": "Продажі",
+      "de": "Verkäufe"
+    },
+    "Review completed sales, revenue and costs for a selected period.": {
+      "ru": "Смотрите завершённые продажи, выручку и затраты за выбранный период.",
+      "cnr": "Pregledajte završene prodaje, prihode i troškove za odabrani period.",
+      "uk": "Переглядайте завершені продажі, виручку й витрати за вибраний період.",
+      "de": "Prüfen Sie abgeschlossene Verkäufe, Umsatz und Kosten für einen gewählten Zeitraum."
+    },
+    "Inventory": {
+      "ru": "Склад",
+      "cnr": "Zalihe",
+      "uk": "Склад",
+      "de": "Lager"
+    },
+    "Track bottles, prepared decants and empty containers separately.": {
+      "ru": "Учитывайте отдельно флаконы, готовые отливанты и пустую тару.",
+      "cnr": "Odvojeno pratite bočice parfema, spremne dekante i praznu ambalažu.",
+      "uk": "Обліковуйте окремо флакони, готові деканти й порожню тару.",
+      "de": "Verwalten Sie Flakons, vorbereitete Abfüllungen und leere Behälter getrennt."
+    },
+    "Catalog": {
+      "ru": "Каталог",
+      "cnr": "Katalog",
+      "uk": "Каталог",
+      "de": "Katalog"
+    },
+    "Look up fragrances and see what is available.": {
+      "ru": "Находите ароматы и проверяйте наличие.",
+      "cnr": "Pronađite mirise i provjerite dostupnost.",
+      "uk": "Знаходьте аромати й перевіряйте наявність.",
+      "de": "Finden Sie Düfte und prüfen Sie deren Verfügbarkeit."
+    },
+    "Quick Sale": {
+      "ru": "Быстрая продажа",
+      "cnr": "Brza prodaja",
+      "uk": "Швидкий продаж",
+      "de": "Schnellverkauf"
+    },
+    "Record a completed sale and review pricing before saving.": {
+      "ru": "Запишите завершённую продажу и проверьте цену перед сохранением.",
+      "cnr": "Evidentirajte završenu prodaju i provjerite cijenu prije čuvanja.",
+      "uk": "Запишіть завершений продаж і перевірте ціну перед збереженням.",
+      "de": "Erfassen Sie einen abgeschlossenen Verkauf und prüfen Sie den Preis vor dem Speichern."
+    },
+    "Built into the workspace": {
+      "ru": "Встроен в рабочее пространство",
+      "cnr": "Ugrađen u aplikaciju",
+      "uk": "Вбудовано в робоче середовище",
+      "de": "Direkt integriert"
+    },
+    "ParfOS Assistant": {
+      "ru": "Ассистент ParfOS",
+      "cnr": "ParfOS asistent",
+      "uk": "Асистент ParfOS",
+      "de": "ParfOS-Assistent"
+    },
+    "Ask in plain language for help finding a fragrance or starting a draft. The operator reviews changes before saving.": {
+      "ru": "Попросите обычными словами подобрать аромат или создать черновик. Перед сохранением изменения проверяет оператор.",
+      "cnr": "Običnim riječima zatražite pomoć pri izboru mirisa ili pravljenju nacrta. Operater provjerava izmjene prije čuvanja.",
+      "uk": "Звичайними словами попросіть підібрати аромат або створити чернетку. Перед збереженням зміни перевіряє оператор.",
+      "de": "Beschreiben Sie in eigenen Worten, welchen Duft Sie suchen oder welchen Entwurf Sie brauchen. Vor dem Speichern prüft ein Mitarbeiter die Änderungen."
+    },
+    "Explore the assistant": {
+      "ru": "Подробнее об ассистенте",
+      "cnr": "Saznajte više o asistentu",
+      "uk": "Докладніше про асистента",
+      "de": "Zum Assistenten"
+    },
+    "ParfOS brings the dashboard, client records, sales, inventory and assistant for a perfume decant business into one workspace.": {
+      "ru": "ParfOS объединяет дашборд, карточки клиентов, продажи, склад и ассистента сервиса распива парфюмерии.",
+      "cnr": "ParfOS objedinjuje kontrolnu tablu, podatke o klijentima, prodaju, zalihe i asistenta za poslovanje sa dekantima parfema.",
+      "uk": "ParfOS об’єднує панель керування, картки клієнтів, продажі, склад і асистента сервісу розпиву парфумів.",
+      "de": "ParfOS vereint Übersicht, Kundendaten, Verkäufe, Lager und Assistent für den Verkauf von Parfümabfüllungen."
+    },
+    "View the full-size Dashboard screenshot": {
+      "ru": "Открыть полный скриншот дашборда",
+      "cnr": "Otvorite snimak kontrolne table u punoj veličini",
+      "uk": "Відкрити повний знімок панелі керування",
+      "de": "Screenshot der Übersicht in voller Größe öffnen"
+    },
+    "ParfOS dashboard with customer recommendations and sales analytics.": {
+      "ru": "Дашборд ParfOS с рекомендациями клиентам и аналитикой продаж.",
+      "cnr": "Kontrolna tabla ParfOS-a sa preporukama za klijente i analizom prodaje.",
+      "uk": "Панель ParfOS із рекомендаціями клієнтам та аналітикою продажів.",
+      "de": "ParfOS-Übersicht mit Kundenempfehlungen und Verkaufsanalysen."
+    },
+    "View the full-size Customers screenshot": {
+      "ru": "Открыть полный скриншот раздела клиентов",
+      "cnr": "Otvorite snimak ekrana klijenata u punoj veličini",
+      "uk": "Відкрити повний знімок розділу клієнтів",
+      "de": "Kunden-Screenshot in voller Größe öffnen"
+    },
+    "ParfOS customer search and filters, with fictional demo customer records.": {
+      "ru": "Поиск и фильтры ParfOS с вымышленными данными клиентов.",
+      "cnr": "Pretraga i filteri u ParfOS-u sa izmišljenim podacima o klijentima.",
+      "uk": "Пошук і фільтри ParfOS із вигаданими даними клієнтів.",
+      "de": "ParfOS-Kundensuche und Filter mit fiktiven Demodaten."
+    },
+    "View the full-size Sales screenshot": {
+      "ru": "Открыть полный скриншот продаж",
+      "cnr": "Otvorite snimak prodaje u punoj veličini",
+      "uk": "Відкрити повний знімок продажів",
+      "de": "Verkaufs-Screenshot in voller Größe öffnen"
+    },
+    "ParfOS sales overview showing time filters, revenue and costs.": {
+      "ru": "Сводка продаж ParfOS с выбором периода, выручкой и затратами.",
+      "cnr": "Pregled prodaje u ParfOS-u sa filterima perioda, prihodima i troškovima.",
+      "uk": "Зведення продажів ParfOS із вибором періоду, виручкою та витратами.",
+      "de": "ParfOS-Verkaufsübersicht mit Zeitfiltern, Umsatz und Kosten."
+    },
+    "View the full-size Inventory screenshot": {
+      "ru": "Открыть полный скриншот склада",
+      "cnr": "Otvorite snimak zaliha u punoj veličini",
+      "uk": "Відкрити повний знімок складу",
+      "de": "Lager-Screenshot in voller Größe öffnen"
+    },
+    "ParfOS inventory overview with bottles, decants and container sections.": {
+      "ru": "Склад ParfOS: флаконы, отливанты и тара.",
+      "cnr": "Pregled zaliha u ParfOS-u: bočice, dekanti i ambalaža.",
+      "uk": "Склад ParfOS: флакони, деканти й тара.",
+      "de": "ParfOS-Lagerübersicht mit Flakons, Abfüllungen und Behältern."
+    },
+    "View the full-size Catalog screenshot": {
+      "ru": "Открыть полный скриншот каталога",
+      "cnr": "Otvorite snimak kataloga u punoj veličini",
+      "uk": "Відкрити повний знімок каталогу",
+      "de": "Katalog-Screenshot in voller Größe öffnen"
+    },
+    "ParfOS fragrance catalog with in-stock entries.": {
+      "ru": "Каталог ароматов ParfOS с отметками о наличии.",
+      "cnr": "Katalog mirisa u ParfOS-u sa oznakama dostupnosti.",
+      "uk": "Каталог ароматів ParfOS із позначками наявності.",
+      "de": "ParfOS-Duftkatalog mit verfügbaren Produkten."
+    },
+    "View the full-size Quick Sale screenshot": {
+      "ru": "Открыть полный скриншот быстрой продажи",
+      "cnr": "Otvorite snimak brze prodaje u punoj veličini",
+      "uk": "Відкрити повний знімок швидкого продажу",
+      "de": "Schnellverkauf-Screenshot in voller Größe öffnen"
+    },
+    "ParfOS Quick Sale checkout with product search, cart and pricing.": {
+      "ru": "Форма быстрой продажи ParfOS: поиск товара, корзина и расчёт цены.",
+      "cnr": "Brza prodaja u ParfOS-u sa pretragom proizvoda, korpom i obračunom cijene.",
+      "uk": "Форма швидкого продажу ParfOS: пошук товару, кошик і розрахунок ціни.",
+      "de": "ParfOS-Schnellverkauf mit Produktsuche, Warenkorb und Preisberechnung."
+    },
+    "ParfOS Assistant | Andy Horn": {
+      "ru": "Ассистент ParfOS | Andy Horn",
+      "cnr": "ParfOS asistent | Andy Horn",
+      "uk": "Асистент ParfOS | Andy Horn",
+      "de": "ParfOS-Assistent | Andy Horn"
+    },
+    "ParfOS · AI assistant": {
+      "ru": "ParfOS · ИИ-ассистент",
+      "cnr": "ParfOS · AI asistent",
+      "uk": "ParfOS · ШІ-асистент",
+      "de": "ParfOS · KI-Assistent"
+    },
+    "Start with a message in plain language instead of filling out a form from scratch.": {
+      "ru": "Начните с сообщения обычными словами, вместо того чтобы заполнять форму с нуля.",
+      "cnr": "Počnite porukom napisanom običnim riječima, umjesto da popunjavate formular od početka.",
+      "uk": "Почніть із повідомлення звичайними словами, замість того щоб заповнювати форму з нуля.",
+      "de": "Beginnen Sie mit einer Nachricht in eigenen Worten, statt ein Formular von Grund auf auszufüllen."
+    },
+    "From a message to a draft": {
+      "ru": "От сообщения к черновику",
+      "cnr": "Od poruke do nacrta",
+      "uk": "Від повідомлення до чернетки",
+      "de": "Von der Nachricht zum Entwurf"
+    },
+    "Describe the request": {
+      "ru": "Опишите задачу",
+      "cnr": "Opišite šta vam treba",
+      "uk": "Опишіть завдання",
+      "de": "Beschreiben Sie Ihr Anliegen"
+    },
+    "For example, ask for perfume recommendations from available stock, or describe an order you need to enter.": {
+      "ru": "Например, попросите подобрать ароматы из наличия или опишите заказ, который нужно внести.",
+      "cnr": "Na primjer, tražite preporuke mirisa sa zaliha ili opišite porudžbinu koju treba unijeti.",
+      "uk": "Наприклад, попросіть підібрати аромати з наявних або опишіть замовлення, яке треба внести.",
+      "de": "Bitten Sie zum Beispiel um Duftempfehlungen aus dem vorhandenen Bestand oder beschreiben Sie eine Bestellung, die Sie erfassen möchten."
+    },
+    "Check what the assistant found": {
+      "ru": "Проверьте результат ассистента",
+      "cnr": "Provjerite šta je asistent našao",
+      "uk": "Перевірте результат асистента",
+      "de": "Prüfen Sie, was der Assistent gefunden hat"
+    },
+    "The assistant can use the catalogue and inventory as context and surface a proposed next step.": {
+      "ru": "Ассистент использует каталог и складские данные и предлагает следующий шаг.",
+      "cnr": "Asistent može da koristi katalog i podatke o zalihama i predloži sljedeći korak.",
+      "uk": "Асистент враховує каталог і складські дані та пропонує наступний крок.",
+      "de": "Der Assistent kann Katalog und Lager als Kontext nutzen und den nächsten Schritt vorschlagen."
+    },
+    "Review before saving": {
+      "ru": "Проверьте перед сохранением",
+      "cnr": "Provjerite prije čuvanja",
+      "uk": "Перевірте перед збереженням",
+      "de": "Vor dem Speichern prüfen"
+    },
+    "The operator can check or correct a draft before committing it to the workspace.": {
+      "ru": "Оператор может проверить и исправить черновик перед сохранением в системе.",
+      "cnr": "Operater može provjeriti ili ispraviti nacrt prije nego što ga sačuva.",
+      "uk": "Оператор може перевірити й виправити чернетку перед збереженням у системі.",
+      "de": "Ein Mitarbeiter kann den Entwurf prüfen oder korrigieren, bevor er ihn speichert."
+    },
+    "Explore how the ParfOS Assistant turns messages into structured draft work that an operator can review.": {
+      "ru": "Посмотрите, как ассистент ParfOS превращает сообщение в черновик, который может проверить оператор.",
+      "cnr": "Pogledajte kako ParfOS asistent pretvara poruke u nacrte koje operater može provjeriti.",
+      "uk": "Дізнайтеся, як асистент ParfOS перетворює повідомлення на чернетку, яку може перевірити оператор.",
+      "de": "Sehen Sie, wie der ParfOS-Assistent Nachrichten in strukturierte Entwürfe zur Prüfung umwandelt."
+    },
+    "Actogram | Andy Horn": {
+      "ru": "Actogram | Andy Horn",
+      "cnr": "Actogram | Andy Horn",
+      "uk": "Actogram | Andy Horn",
+      "de": "Actogram | Andy Horn"
+    },
+    "Audiovisual software": {
+      "ru": "Аудиовизуальный продукт",
+      "cnr": "Audiovizuelni softver",
+      "uk": "Аудіовізуальний продукт",
+      "de": "Audiovisuelle Software"
+    },
+    "A way to see and hear patterns in recorded sleep and activity.": {
+      "ru": "Способ увидеть и услышать закономерности в данных о сне и активности.",
+      "cnr": "Način da vidite i čujete obrasce u podacima o snu i aktivnosti.",
+      "uk": "Спосіб побачити й почути закономірності в даних про сон і активність.",
+      "de": "Muster in aufgezeichneten Schlaf- und Aktivitätsdaten sichtbar und hörbar machen."
+    },
+    "Explore the rhythm in the data": {
+      "ru": "Исследуйте ритм в данных",
+      "cnr": "Istražite ritam u podacima",
+      "uk": "Досліджуйте ритм у даних",
+      "de": "Den Rhythmus in den Daten entdecken"
+    },
+    "One turn, one day": {
+      "ru": "Один виток, один день",
+      "cnr": "Jedan krug, jedan dan",
+      "uk": "Один виток, один день",
+      "de": "Eine Runde, ein Tag"
+    },
+    "The spiral lays out the timeline, making changes in the timing of sleep and activity visible across days.": {
+      "ru": "Спираль показывает ход времени и помогает увидеть, как изо дня в день меняются периоды сна и активности.",
+      "cnr": "Spirala prikazuje tok vremena i čini vidljivim promjene u rasporedu sna i aktivnosti iz dana u dan.",
+      "uk": "Спіраль показує плин часу й допомагає побачити, як із дня на день змінюються періоди сну й активності.",
+      "de": "Die Spirale bildet den zeitlichen Verlauf ab. So werden Veränderungen bei Schlaf- und Aktivitätszeiten über mehrere Tage sichtbar."
+    },
+    "Data becomes music": {
+      "ru": "Данные становятся музыкой",
+      "cnr": "Podaci postaju muzika",
+      "uk": "Дані стають музикою",
+      "de": "Aus Daten wird Musik"
+    },
+    "Activity can trigger rhythmic accents. Changes in sleep timing and regularity can influence harmony and musical phrasing.": {
+      "ru": "Активность может запускать ритмические акценты. Время и регулярность сна могут влиять на гармонию и музыкальные фразы.",
+      "cnr": "Aktivnost može izazvati ritmičke akcente. Vrijeme i redovnost sna mogu uticati na harmoniju i muzičke fraze.",
+      "uk": "Активність може запускати ритмічні акценти. Час і регулярність сну можуть впливати на гармонію та музичні фрази.",
+      "de": "Aktivität kann rhythmische Akzente auslösen. Schlafzeiten und ihre Regelmäßigkeit können Harmonie und musikalische Phrasierung beeinflussen."
+    },
+    "Built for exploration": {
+      "ru": "Для исследования данных",
+      "cnr": "Napravljeno za istraživanje",
+      "uk": "Для дослідження даних",
+      "de": "Zum Erkunden der Daten"
+    },
+    "The sound and visualisation respond to the CSV you load. The result is an interpretation of the data, not a diagnosis.": {
+      "ru": "Звук и визуализация зависят от загруженного CSV. Это интерпретация данных, а не диагноз.",
+      "cnr": "Zvuk i vizuelni prikaz zavise od CSV datoteke koju učitate. Rezultat je tumačenje podataka, a ne dijagnoza.",
+      "uk": "Звук і візуалізація залежать від завантаженого CSV. Це інтерпретація даних, а не діагноз.",
+      "de": "Klang und Visualisierung reagieren auf die geladene CSV-Datei. Das Ergebnis ist eine Interpretation der Daten und keine Diagnose."
+    },
+    "Actogram is an audiovisual prototype that maps sleep and activity data from CSV files to an interactive spiral and musical score.": {
+      "ru": "Actogram преобразует данные о сне и активности из CSV в интерактивную спираль и музыкальную композицию.",
+      "cnr": "Actogram je audiovizuelni prototip koji podatke o snu i aktivnosti iz CSV datoteke prikazuje kao interaktivnu spiralu i muzičku kompoziciju.",
+      "uk": "Actogram перетворює дані про сон і активність із CSV на інтерактивну спіраль і музичну композицію.",
+      "de": "Actogram setzt Schlaf- und Aktivitätsdaten aus CSV-Dateien in eine interaktive Spirale und eine musikalische Komposition um."
+    },
+    "Page not found | Andy Horn": {
+      "ru": "Страница не найдена | Andy Horn",
+      "cnr": "Stranica nije pronađena | Andy Horn",
+      "uk": "Сторінку не знайдено | Andy Horn",
+      "de": "Seite nicht gefunden | Andy Horn"
+    },
+    "Page not found": {
+      "ru": "Страница не найдена",
+      "cnr": "Stranica nije pronađena",
+      "uk": "Сторінку не знайдено",
+      "de": "Seite nicht gefunden"
+    },
+    "Back to Andy Horn": {
+      "ru": "На главную Andy Horn",
+      "cnr": "Nazad na početnu stranicu",
+      "uk": "На головну Andy Horn",
+      "de": "Zurück zu Andy Horn"
+    }
+  }
+}
