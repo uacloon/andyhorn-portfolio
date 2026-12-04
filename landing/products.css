@@ -16,13 +16,8 @@
 .product-content p{margin-top:.55rem}
 .product-link{font-weight:700;display:inline-flex;align-items:center;min-height:46px;gap:.45em;margin-top:.62rem;color:#263e31}
 .product-art{aspect-ratio:1535/1024;position:relative;display:grid;place-items:center;overflow:hidden;border-radius:var(--radius-3)}
-.parfos-art{background:radial-gradient(ellipse at 57% 22%,#ecdfcb,#d3c2a9);color:#44362c}
 .actogram-art{background:#070a12}
-.actogram-art img{display:block;width:100%;height:auto}
-.art-label{position:absolute;left:1rem;bottom:.8rem;font-family:var(--mono);font-size:.75rem;letter-spacing:.085em;text-transform:uppercase;font-weight:700}
-.bottle{width:18%;height:55%;margin-top:4%;border:1px solid #4e3f33;border-radius:12% 12% 22% 22%;background:linear-gradient(90deg,#b2967185,#f9f1e480,#aa8b6680);position:relative;box-shadow:0 1.3rem 3.2rem #4c372c42}
-.bottle::before{content:"";position:absolute;top:-24%;left:27%;height:24%;width:44%;border-radius:9% 9% 0 0;background:#473a30}
-.bottle i{position:absolute;width:74%;height:32%;background:#f6eddb;left:13%;top:42%;border:1px solid #8a7861}
+.product-art img{display:block;width:100%;height:auto}
 .product-content{padding-block:clamp(2.8rem,7vw,6rem)}
 .screen-list{margin-top:1.65rem;border-block:1px solid #cbd4ca}
 .screen-list section{padding:1.15rem 0;scroll-margin-top:1rem}
