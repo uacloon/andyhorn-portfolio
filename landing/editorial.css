@@ -46,7 +46,7 @@ body.home{--paper:#f3f3ef;--ink:#1c201e;--muted:#4a514d;--line:#cacfc8;--moss:#4
 .home .contact a:focus-visible{outline-color:#41674a}
 @media(max-width:760px){
  .home .hero{padding:4.1rem 0 3.9rem}
- .home .hero h1{font-size:clamp(2.9rem,11.2vw,5.4rem);letter-spacing:-.077em}
+ .home .hero h1{font-size:clamp(2.05rem,10.2vw,5.4rem);letter-spacing:-.077em}
  .home .hero h1 em{font-size:.72em}
  .home .workflow figcaption{display:grid}
  .home .workflow ol,.home .services{display:block}
