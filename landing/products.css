@@ -30,10 +30,3 @@
 @media(max-width:680px){.product-grid{grid-template-columns:1fr}.product-hero h1{font-size:clamp(2.9rem,13vw,5.6rem)}}
 
 .assistant-examples{margin-top:clamp(2.4rem,6vw,4.2rem);scroll-margin-top:1rem}
-
-.actogram-gallery{margin-top:clamp(2.4rem,6vw,4.2rem)}
-.actogram-gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1rem,3vw,2rem);margin-top:1.65rem}
-.actogram-gallery figure:first-child{grid-column:1/-1}
-.actogram-gallery a{display:grid;gap:.6rem;font-weight:670}
-.actogram-gallery img{display:block;width:100%;height:auto;border-radius:var(--radius-3);background:#070a12}
-@media(max-width:680px){.actogram-gallery-grid{grid-template-columns:minmax(0,1fr)}}

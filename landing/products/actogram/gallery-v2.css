@@ -1,0 +1,10 @@
+/* Separate file so cached versions of the shared product CSS cannot remove the gallery layout. */
+.actogram-gallery{max-width:52rem;margin-top:clamp(2.4rem,6vw,4.2rem)}
+.actogram-gallery .actogram-gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:clamp(1rem,3vw,1.75rem);margin-top:1.4rem}
+.actogram-gallery .actogram-gallery-grid>figure{min-width:0;grid-column:auto;margin:0}
+.actogram-gallery .actogram-gallery-grid a{display:grid;grid-template-columns:minmax(0,1fr);gap:.5rem;font-weight:670;text-align:left;overflow-wrap:anywhere}
+.actogram-gallery .actogram-gallery-grid img{width:100%;border-radius:var(--radius-3,.75rem);background:#070a12}
+@media(max-width:680px){
+  .actogram-gallery .actogram-gallery-grid{gap:1rem .75rem;margin-top:1rem}
+  .actogram-gallery .actogram-gallery-grid a{font-size:.875rem;line-height:1.35}
+}
