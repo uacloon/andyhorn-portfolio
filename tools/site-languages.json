@@ -929,6 +929,102 @@
       "cnr": "Automatizujte alate koje već koristite ili napravite aplikaciju prilagođenu načinu rada vašeg preduzeća.",
       "uk": "Автоматизуйте звичні інструменти або створіть застосунок під процеси свого бізнесу.",
       "de": "Automatisieren Sie Ihre vorhandenen Tools oder lassen Sie eine Web-App für Ihre betrieblichen Abläufe entwickeln."
+    },
+    "ParfOS is a workspace for perfume decant businesses with a personal AI assistant. It recommends what to offer each customer, checks stock and can record a completed sale after you confirm it.": {
+      "ru": "ParfOS помогает управлять сервисом распива парфюмерии. Личный ИИ-ассистент подсказывает, какие ароматы предложить конкретному клиенту, проверяет остатки и записывает завершённую продажу после вашего подтверждения.",
+      "cnr": "ParfOS je radno okruženje za prodaju dekanta parfema sa ličnim AI asistentom. Predlaže šta ponuditi svakom klijentu, provjerava zalihe i može evidentirati završenu prodaju nakon vaše potvrde.",
+      "uk": "ParfOS допомагає керувати сервісом розпиву парфумів. Персональний ШІ-асистент підказує, які аромати запропонувати конкретному клієнту, перевіряє залишки й записує завершений продаж після підтвердження.",
+      "de": "ParfOS ist ein Arbeitsbereich für den Verkauf von Parfümabfüllungen mit einem persönlichen KI-Assistenten. Er empfiehlt passende Düfte, prüft den Lagerbestand und kann abgeschlossene Verkäufe nach Ihrer Bestätigung erfassen."
+    },
+    "See what the AI assistant can do": {
+      "ru": "Что умеет ИИ-ассистент",
+      "cnr": "Pogledajte šta AI asistent može da uradi",
+      "uk": "Що вміє ШІ-асистент",
+      "de": "Was der KI-Assistent kann"
+    },
+    "The standout feature": {
+      "ru": "Главная особенность",
+      "cnr": "Glavna prednost",
+      "uk": "Головна особливість",
+      "de": "Das Besondere"
+    },
+    "A personal AI assistant that takes action": {
+      "ru": "Личный ИИ-ассистент, который выполняет действия в ParfOS",
+      "cnr": "Lični AI asistent koji obavlja radnje u ParfOS-u",
+      "uk": "Персональний ШІ-асистент, який виконує дії в ParfOS",
+      "de": "Ein persönlicher KI-Assistent, der Aufgaben in ParfOS übernimmt"
+    },
+    "Ask what to offer a customer or describe a sale in plain language. The assistant uses your business data and shows you what it will save before recording the sale.": {
+      "ru": "Спросите, что предложить клиенту, или опишите продажу обычными словами. Ассистент использует данные вашего бизнеса и перед записью показывает, что именно сохранит.",
+      "cnr": "Pitajte šta ponuditi klijentu ili opišite prodaju običnim riječima. Asistent koristi podatke iz vašeg poslovanja i prije evidentiranja prikazuje šta će sačuvati.",
+      "uk": "Запитайте, що запропонувати клієнту, або опишіть продаж звичайними словами. Асистент використовує дані вашого бізнесу й перед записом показує, що саме збереже.",
+      "de": "Fragen Sie nach einem passenden Angebot für einen Kunden oder beschreiben Sie einen Verkauf in eigenen Worten. Der Assistent nutzt Ihre Geschäftsdaten und zeigt vor der Erfassung, was gespeichert wird."
+    },
+    "ParfOS combines customers, sales and perfume inventory with a personal AI assistant for recommendations and confirmed sale recording.": {
+      "ru": "ParfOS объединяет клиентов, продажи и склад парфюмерного сервиса. Личный ИИ-ассистент рекомендует ароматы и записывает продажи после подтверждения.",
+      "cnr": "ParfOS objedinjuje klijente, prodaju i zalihe parfema. Lični AI asistent preporučuje mirise i evidentira prodaju nakon potvrde.",
+      "uk": "ParfOS об’єднує клієнтів, продажі та склад парфумерного сервісу. Персональний ШІ-асистент рекомендує аромати й записує продажі після підтвердження.",
+      "de": "ParfOS vereint Kunden, Verkäufe und Parfümbestände. Ein persönlicher KI-Assistent empfiehlt Düfte und erfasst bestätigte Verkäufe."
+    },
+    "Run day-to-day work from chat. Ask for a recommendation, check stock, prepare a draft order or record a completed sale after review.": {
+      "ru": "Ведите повседневную работу из чата: подбирайте ароматы клиентам, проверяйте остатки, готовьте черновики заказов и записывайте завершённые продажи после проверки.",
+      "cnr": "Vodite svakodnevni posao iz četa: tražite preporuke, provjeravajte zalihe, pripremajte nacrte porudžbina ili evidentirajte završenu prodaju nakon provjere.",
+      "uk": "Ведіть щоденну роботу з чату: добирайте аромати клієнтам, перевіряйте залишки, готуйте чернетки замовлень і записуйте завершені продажі після перевірки.",
+      "de": "Erledigen Sie alltägliche Aufgaben im Chat: Empfehlungen einholen, Bestände prüfen, Bestellentwürfe erstellen oder abgeschlossene Verkäufe nach Prüfung erfassen."
+    },
+    "What you can delegate": {
+      "ru": "Что можно поручить ассистенту",
+      "cnr": "Šta možete povjeriti asistentu",
+      "uk": "Що можна доручити асистенту",
+      "de": "Welche Aufgaben Sie delegieren können"
+    },
+    "Find the right fragrance for a customer": {
+      "ru": "Подобрать аромат конкретному клиенту",
+      "cnr": "Pronađite odgovarajući miris za klijenta",
+      "uk": "Дібрати аромат конкретному клієнту",
+      "de": "Einen passenden Duft für einen Kunden finden"
+    },
+    "The assistant uses saved preferences and current stock to suggest fragrances you can actually offer.": {
+      "ru": "Ассистент учитывает предпочтения клиента и остатки, чтобы предложить только то, что есть в наличии.",
+      "cnr": "Asistent koristi sačuvane preferencije i trenutno stanje zaliha da predloži mirise koje zaista možete ponuditi.",
+      "uk": "Асистент враховує вподобання клієнта й залишки, щоб запропонувати лише те, що є в наявності.",
+      "de": "Der Assistent berücksichtigt gespeicherte Vorlieben und den aktuellen Bestand und empfiehlt Düfte, die tatsächlich verfügbar sind."
+    },
+    "Record a completed sale": {
+      "ru": "Записать завершённую продажу",
+      "cnr": "Evidentirajte završenu prodaju",
+      "uk": "Записати завершений продаж",
+      "de": "Einen abgeschlossenen Verkauf erfassen"
+    },
+    "Describe what you sold. The assistant prepares the entry for review and records it in ParfOS after you confirm the details.": {
+      "ru": "Опишите, что продали. Ассистент подготовит запись для проверки и сохранит её в ParfOS после подтверждения деталей.",
+      "cnr": "Opišite šta ste prodali. Asistent priprema unos za provjeru i evidentira ga u ParfOS-u nakon što potvrdite podatke.",
+      "uk": "Опишіть, що продали. Асистент підготує запис до перевірки й збереже його в ParfOS після підтвердження деталей.",
+      "de": "Beschreiben Sie, was Sie verkauft haben. Der Assistent bereitet den Eintrag zur Prüfung vor und speichert ihn in ParfOS, sobald Sie die Angaben bestätigen."
+    },
+    "Check stock or start an order": {
+      "ru": "Проверить склад или начать заказ",
+      "cnr": "Provjerite zalihe ili započnite porudžbinu",
+      "uk": "Перевірити залишки або почати замовлення",
+      "de": "Bestand prüfen oder eine Bestellung vorbereiten"
+    },
+    "Ask what is in stock or describe an order to prepare a draft. You review changes before they are saved.": {
+      "ru": "Спросите, что есть на складе, или опишите заказ, чтобы ассистент подготовил черновик. Изменения сохраняются после проверки.",
+      "cnr": "Pitajte šta je na zalihama ili opišite porudžbinu da asistent pripremi nacrt. Izmjene provjeravate prije čuvanja.",
+      "uk": "Запитайте, що є на складі, або опишіть замовлення, щоб асистент підготував чернетку. Зміни зберігаються після перевірки.",
+      "de": "Fragen Sie nach dem Lagerbestand oder beschreiben Sie eine Bestellung für einen Entwurf. Sie prüfen die Änderungen, bevor sie gespeichert werden."
+    },
+    "The ParfOS AI assistant suggests in-stock fragrances for individual customers, prepares draft orders and records completed sales after confirmation.": {
+      "ru": "ИИ-ассистент ParfOS рекомендует конкретным клиентам ароматы из наличия, готовит черновики заказов и записывает завершённые продажи после подтверждения.",
+      "cnr": "AI asistent ParfOS-a predlaže dostupne mirise za pojedine klijente, priprema nacrte porudžbina i evidentira završenu prodaju nakon potvrde.",
+      "uk": "ШІ-асистент ParfOS рекомендує конкретним клієнтам аромати з наявних, готує чернетки замовлень і записує завершені продажі після підтвердження.",
+      "de": "Der KI-Assistent in ParfOS empfiehlt verfügbare Düfte für einzelne Kunden, bereitet Bestellentwürfe vor und erfasst abgeschlossene Verkäufe nach Bestätigung."
+    },
+    "Customers, sales, perfume stock and a personal AI assistant in one workspace. Get customer-specific recommendations and record sales from chat after review.": {
+      "ru": "Клиенты, продажи, склад парфюмерии и личный ИИ-ассистент в одном приложении. Получайте рекомендации для конкретных клиентов и записывайте продажи из чата после проверки.",
+      "cnr": "Klijenti, prodaja, zalihe parfema i lični AI asistent na jednom mjestu. Dobijajte preporuke prilagođene klijentima i evidentirajte prodaju iz četa nakon provjere.",
+      "uk": "Клієнти, продажі, склад парфумів і персональний ШІ-асистент в одному застосунку. Отримуйте рекомендації для конкретних клієнтів і записуйте продажі з чату після перевірки.",
+      "de": "Kunden, Verkäufe, Parfümbestände und ein persönlicher KI-Assistent an einem Ort. Erhalten Sie passende Empfehlungen und erfassen Sie Verkäufe aus dem Chat nach Prüfung."
     }
   }
 }

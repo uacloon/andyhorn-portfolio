@@ -26,3 +26,6 @@
   .parfos-stage{max-height:36rem}.parfos-phone{width:58%;max-width:14.5rem}
   .parfos-assistant{display:block}.parfos-assistant .product-link{margin-top:.55rem}
 }
+
+.parfos-hero-link{display:inline-flex;align-items:center;margin-top:.8rem;min-height:44px;color:#e4f0e4;font-weight:700;text-underline-offset:.28em}
+.parfos-hero-link:hover{text-decoration-thickness:.13em}
