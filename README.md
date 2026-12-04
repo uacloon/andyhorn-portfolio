@@ -81,3 +81,7 @@ Reduced motion, short viewports and JavaScript-disabled browsers retain normal d
 ## Validation scope
 
 Playwright checks Chromium and WebKit at 390×844, 430×932 and 1440×900, chapter navigation, final-scene isolation, horizontal overflow, dialog behavior, resize, dynamic reduced-motion changes and no-JavaScript fallback. WebKit emulation is useful coverage, but is not a physical iPhone/Safari test. Lint is not configured.
+
+## Live site
+
+Cloudflare Pages builds `main` with `npm run build` and serves `dist/`. The current public pages are in `landing/`; use `npm run dev:landing` for local editing. The original cinematic project is retained in its original files and can still be built with `npm run build:legacy`. See `LANDING-DESIGN.md` for the CSS asset provenance.

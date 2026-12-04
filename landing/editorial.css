@@ -1,0 +1,65 @@
+/* Homepage composition. No motion, fonts, or scripts are downloaded. */
+body.home{--paper:#f3f3ef;--ink:#1c201e;--muted:#4a514d;--line:#cacfc8;--moss:#415249;--night:#151c18;--night-line:#46544b;--mint:#d8ead8;--display:var(--sans);background:var(--paper)}
+.home .wrap{width:min(74rem,calc(100% - max(3rem,8vw)))}
+.home header{background:var(--night);color:#f5f6ef;border-color:var(--night-line)}
+.home header .wrap{min-height:4.5rem}
+.home header .brand{font-family:var(--display);font-size:1.04rem;letter-spacing:-.025em}
+.home header a:focus-visible,.home .hero a:focus-visible{outline-color:var(--mint)}
+.home header nav a{color:#e1e9e0}
+.home .hero{display:block;padding:clamp(4.2rem,9vw,8.8rem) 0 clamp(3.7rem,7vw,7.6rem);background:var(--night);color:#f7f7ef;text-align:center}
+.home .hero .wrap{width:min(76rem,calc(100% - 2.5rem))}
+.home .hero .eyebrow{color:var(--mint);font-size:.82rem;letter-spacing:.12em;margin-bottom:clamp(1.45rem,3vw,2.6rem)}
+.home .hero h1{font:680 clamp(3rem,10.4vw,9.4rem)/.9 var(--display);letter-spacing:-.092em;margin:0 auto}
+.home .hero h1 em{font:400 .66em/1.05 var(--serif);font-style:italic;letter-spacing:-.072em;color:var(--mint);margin:.13em 0 0}
+.home .hero .lead{color:#d6e0d8;max-width:51ch;margin:clamp(1.35rem,3vw,2.25rem) auto 0;font-size:clamp(1.02rem,1.65vw,1.22rem)}
+.home .hero .row{justify-content:center;margin-top:1.6rem}
+.home .hero .button{background:var(--mint);border-color:var(--mint);color:#202920}
+.home .hero .button:hover{background:#f1f5ed}
+.home .hero .plain{color:#f5f6ef}
+.home .proof{padding:clamp(2.7rem,5vw,4.5rem) 0;border-bottom:var(--rule)}
+.home .workflow{padding:0;border-radius:0;box-shadow:none;background:none;color:var(--ink);isolation:auto}
+.home .workflow::before,.home .workflow ol::before{content:none}
+.home .workflow figcaption{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem 2rem;margin:0 0 1.7rem}
+.home .workflow figcaption span{color:var(--moss)}
+.home .workflow figcaption strong{font:400 clamp(1.85rem,4.4vw,3.35rem)/1.04 var(--serif);letter-spacing:-.061em}
+.home .workflow ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding-left:0;border-block:var(--rule)}
+.home .workflow li{margin:0!important;border:0;border-radius:0;background:none;padding:1.3rem clamp(.8rem,2.7vw,2rem) 1.4rem;min-width:0}
+.home .workflow li:first-child{padding-left:0}
+.home .workflow li+li{border-left:var(--rule)}
+.home .workflow li::before{content:none}
+.home .workflow .stage-label{display:block;font:700 .79rem/1.2 var(--mono);letter-spacing:.095em;text-transform:uppercase;color:#4a5a50;margin:0 0 .6rem}
+.home .workflow b{font-size:clamp(.97rem,1.67vw,1.18rem);line-height:1.25}
+.home .workflow small,.home .workflow-note{color:var(--muted);font-size:.91rem}
+.home .workflow small{margin-top:.45rem}.home .workflow-note{margin-top:1rem}
+.home #services{border-top:0;padding-block:clamp(3.4rem,7vw,6.2rem)}
+.home #services .section-head h2{font:680 clamp(2.25rem,5.8vw,4.6rem)/.96 var(--display);letter-spacing:-.073em;text-wrap:initial;max-width:15ch}
+.home #services .section-head{margin-bottom:2.2rem}
+.home .services{border-block:var(--rule);display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.home .service{border-top:0;display:flex;flex-direction:column;gap:1rem;padding:1.5rem clamp(1rem,2.3vw,1.7rem) 1.8rem}
+.home .service:first-child{padding-left:0}
+.home .service+.service{border-left:var(--rule)}
+.home .service h3{text-wrap:initial;line-height:1.17;font-size:clamp(1.18rem,2vw,1.54rem)}
+.home .service .example{margin-top:.9rem}
+.home .approach{background:#e6eae3}
+.home .approach .pair{gap:clamp(2rem,10vw,10rem)}
+.home .faq{border:0}
+.home .contact{border-radius:0;background:#dfe9de;color:var(--ink);padding:clamp(1.65rem,4vw,3.3rem)}
+.home .contact p:not(.eyebrow),.home .contact .eyebrow{color:var(--moss)}
+.home .contact .button{background:var(--night);color:#fff;border-color:var(--night)}
+.home .contact .button:hover{background:#394a3f}
+.home .contact a:focus-visible{outline-color:#41674a}
+@media(max-width:760px){
+ .home .wrap{width:calc(100% - 2.5rem)}
+ .home .hero{padding:4.1rem 0 3.9rem}
+ .home .hero h1{font-size:clamp(2.9rem,11.2vw,5.4rem);letter-spacing:-.077em}
+ .home .hero h1 em{font-size:.72em}
+ .home .workflow figcaption{display:grid}
+ .home .workflow ol,.home .services{display:block}
+ .home .workflow li,.home .workflow li:first-child{padding:.95rem 0}
+ .home .workflow li+li,.home .service+.service{border-left:0;border-top:var(--rule)}
+ .home .workflow li .stage-label{margin-bottom:.42rem}
+ .home .service,.home .service:first-child{padding:1.15rem 0;gap:.52rem}
+ .home #services .section-head{margin-bottom:1.4rem}
+ .home .workflow-note{text-align:left}
+}
+@media(max-width:370px){.home header .wrap{width:calc(100% - 1.55rem);gap:.4rem}.home header nav{gap:.5rem}.home header nav a{font-size:.78rem}.home header .brand{font-size:.94rem}}

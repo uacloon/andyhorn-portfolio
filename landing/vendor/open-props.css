@@ -1,0 +1,12 @@
+/* Open Props v1.6.0 | MIT | 5e21d4a135ca3e6d05708479349c26878508d1df | selected design tokens */
+:root {
+  --size-fluid-2: clamp(1rem, 2vw, 1.5rem);
+  --size-fluid-4: clamp(2rem, 4vw, 3rem);
+  --size-fluid-5: clamp(4rem, 5vw, 5rem);
+  --size-fluid-6: clamp(5rem, 7vw, 7.5rem);
+  --font-size-fluid-1: clamp(1rem, 4vw, 1.5rem);
+  --font-size-fluid-3: clamp(2rem, 9vw, 3.5rem);
+  --border-size-1: 1px;
+  --radius-2: 5px;
+  --radius-3: 1rem;
+}
