@@ -1,1 +1,4 @@
-/portfolio.html /portfolio/ 301
+/portfolio.html /products/ 301
+/portfolio/ /products/ 301
+/portfolio /products/ 301
+/portfolio/index.html /products/ 301
