@@ -1025,6 +1025,36 @@
       "cnr": "Klijenti, prodaja, zalihe parfema i lični AI asistent na jednom mjestu. Dobijajte preporuke prilagođene klijentima i evidentirajte prodaju iz četa nakon provjere.",
       "uk": "Клієнти, продажі, склад парфумів і персональний ШІ-асистент в одному застосунку. Отримуйте рекомендації для конкретних клієнтів і записуйте продажі з чату після перевірки.",
       "de": "Kunden, Verkäufe, Parfümbestände und ein persönlicher KI-Assistent an einem Ort. Erhalten Sie passende Empfehlungen und erfassen Sie Verkäufe aus dem Chat nach Prüfung."
+    },
+    "Two questions you can ask": {
+      "ru": "Два примера запросов",
+      "cnr": "Dva pitanja koja možete postaviti",
+      "uk": "Два приклади запитів",
+      "de": "Zwei Fragen an den Assistenten"
+    },
+    "Which customers should I offer Gris Charnel to?": {
+      "ru": "Кому из клиентов предложить Gris Charnel?",
+      "cnr": "Kojim klijentima da ponudim Gris Charnel?",
+      "uk": "Кому з клієнтів запропонувати Gris Charnel?",
+      "de": "Welchen Kunden sollte ich Gris Charnel anbieten?"
+    },
+    "The assistant finds customers whose saved preferences match the fragrance.": {
+      "ru": "Ассистент находит клиентов, у которых этот аромат отмечен в предпочтениях.",
+      "cnr": "Asistent pronalazi klijente kojima je ovaj miris upisan među preferencijama.",
+      "uk": "Асистент знаходить клієнтів, у яких цей аромат позначено у вподобаннях.",
+      "de": "Der Assistent findet Kunden, die diesen Duft in ihren gespeicherten Vorlieben haben."
+    },
+    "Which fragrances brought in the most revenue last month?": {
+      "ru": "Какие ароматы принесли больше всего выручки в прошлом месяце?",
+      "cnr": "Koji su mirisi donijeli najviše prihoda prošlog mjeseca?",
+      "uk": "Які аромати принесли найбільше виручки минулого місяця?",
+      "de": "Welche Düfte haben letzten Monat den meisten Umsatz erzielt?"
+    },
+    "It ranks fragrances by revenue from completed sales, without counting open orders.": {
+      "ru": "Ассистент составляет рейтинг по выручке от завершённых продаж, не включая открытые заказы.",
+      "cnr": "Asistent rangira mirise prema prihodu od završenih prodaja, bez otvorenih porudžbina.",
+      "uk": "Асистент складає рейтинг за виручкою від завершених продажів, не враховуючи відкриті замовлення.",
+      "de": "Der Assistent sortiert die Düfte nach dem Umsatz aus abgeschlossenen Verkäufen. Offene Bestellungen zählen nicht mit."
     }
   }
 }
