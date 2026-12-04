@@ -7,12 +7,14 @@
 .crumb{font-size:.9rem;color:#e0e9de;margin:0 0 clamp(1.4rem,4vw,3rem)}
 .crumb span{padding:0 .5em}
 .product-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1rem,4vw,3.4rem);margin-block:clamp(2.5rem,6vw,5.5rem)}
-.product-card{border-bottom:1px solid #cbd4ca}
+.product-card{display:flex;min-width:0;flex-direction:column;border-bottom:var(--rule)}
 .product-card h2 a{text-decoration:none}
 .product-card h2 a:hover{text-decoration:underline}
-.product-card-copy{padding:1.15rem 0 1.55rem}
-.product-card-copy p,.product-content p{margin-top:.55rem;color:#505b54;max-width:59ch}
-.product-link{font-weight:700;display:inline-flex;align-items:center;min-height:46px;margin-top:.62rem;color:#263e31}
+.product-card-copy{display:flex;flex:1;flex-direction:column;align-items:flex-start;gap:.62rem;padding:1.15rem 0 1.55rem}
+.product-card-copy .product-link{margin-top:auto}
+.product-card-copy p,.product-content p{color:var(--muted);max-width:59ch}
+.product-content p{margin-top:.55rem}
+.product-link{font-weight:700;display:inline-flex;align-items:center;min-height:46px;gap:.45em;margin-top:.62rem;color:#263e31}
 .product-art{height:clamp(10rem,27vw,20rem);position:relative;display:grid;place-items:center;overflow:hidden;border-radius:var(--radius-3)}
 .parfos-art{background:radial-gradient(ellipse at 57% 22%,#ecdfcb,#d3c2a9);color:#44362c}
 .actogram-art{background:radial-gradient(ellipse at 55% 60%,#253d31,#141f1a);color:#e0f1e0}
