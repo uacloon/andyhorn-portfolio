@@ -984,12 +984,6 @@
       "uk": "Дібрати аромат конкретному клієнту",
       "de": "Einen passenden Duft für einen Kunden finden"
     },
-    "The assistant uses saved preferences and current stock to suggest fragrances you can actually offer.": {
-      "ru": "Ассистент учитывает предпочтения клиента и остатки, чтобы предложить только то, что есть в наличии.",
-      "cnr": "Asistent koristi sačuvane preferencije i trenutno stanje zaliha da predloži mirise koje zaista možete ponuditi.",
-      "uk": "Асистент враховує вподобання клієнта й залишки, щоб запропонувати лише те, що є в наявності.",
-      "de": "Der Assistent berücksichtigt gespeicherte Vorlieben und den aktuellen Bestand und empfiehlt Düfte, die tatsächlich verfügbar sind."
-    },
     "Record a completed sale": {
       "ru": "Записать завершённую продажу",
       "cnr": "Evidentirajte završenu prodaju",
@@ -1032,18 +1026,6 @@
       "uk": "Два приклади запитів",
       "de": "Zwei Fragen an den Assistenten"
     },
-    "Which customers should I offer Gris Charnel to?": {
-      "ru": "Кому из клиентов предложить Gris Charnel?",
-      "cnr": "Kojim klijentima da ponudim Gris Charnel?",
-      "uk": "Кому з клієнтів запропонувати Gris Charnel?",
-      "de": "Welchen Kunden sollte ich Gris Charnel anbieten?"
-    },
-    "The assistant finds customers whose saved preferences match the fragrance.": {
-      "ru": "Ассистент находит клиентов, у которых этот аромат отмечен в предпочтениях.",
-      "cnr": "Asistent pronalazi klijente kojima je ovaj miris upisan među preferencijama.",
-      "uk": "Асистент знаходить клієнтів, у яких цей аромат позначено у вподобаннях.",
-      "de": "Der Assistent findet Kunden, die diesen Duft in ihren gespeicherten Vorlieben haben."
-    },
     "Which fragrances brought in the most revenue last month?": {
       "ru": "Какие ароматы принесли больше всего выручки в прошлом месяце?",
       "cnr": "Koji su mirisi donijeli najviše prihoda prošlog mjeseca?",
@@ -1055,6 +1037,24 @@
       "cnr": "Asistent rangira mirise prema prihodu od završenih prodaja, bez otvorenih porudžbina.",
       "uk": "Асистент складає рейтинг за виручкою від завершених продажів, не враховуючи відкриті замовлення.",
       "de": "Der Assistent sortiert die Düfte nach dem Umsatz aus abgeschlossenen Verkäufen. Offene Bestellungen zählen nicht mit."
+    },
+    "Which in-stock fragrances would suit Anna’s taste?": {
+      "ru": "Что из наличия предложить Анне с учётом её вкуса?",
+      "cnr": "Koje mirise sa zaliha da ponudim Ani, prema njenom ukusu?",
+      "uk": "Які аромати з наявних запропонувати Анні з огляду на її смак?",
+      "de": "Welche verfügbaren Düfte passen zu Annas Geschmack?"
+    },
+    "The assistant looks at what Anna likes and compares the profiles of fragrances in stock, including their accords, fragrance families and notes. It can suggest a new fragrance with a similar overall character, not just an exact match or one with the same notes.": {
+      "ru": "Ассистент учитывает, что нравится Анне, и сравнивает ароматы из наличия по аккордам, семейству и нотам. Он может предложить новый аромат с похожим характером, даже если ноты не совпадают.",
+      "cnr": "Asistent uzima u obzir šta Ana voli i poredi dostupne mirise po akordima, mirisnim porodicama i notama. Može da predloži novi miris sličnog karaktera, čak i kada se note ne podudaraju.",
+      "uk": "Асистент враховує, що подобається Анні, і порівнює наявні аромати за акордами, сімейством і нотами. Він може запропонувати новий аромат зі схожим характером, навіть якщо ноти не збігаються.",
+      "de": "Der Assistent berücksichtigt, welche Düfte Anna mag, und vergleicht verfügbare Düfte nach Akkorden, Duftfamilien und Noten. Er kann einen neuen Duft mit ähnlichem Charakter empfehlen, auch wenn die Noten nicht übereinstimmen."
+    },
+    "The assistant matches each customer’s preferences to fragrances you have in stock. It can look beyond exact matches to suggest something new with a similar scent profile.": {
+      "ru": "Ассистент подбирает ароматы из наличия под предпочтения клиента. Он ищет не только точные совпадения, но и новые варианты с похожим профилем звучания.",
+      "cnr": "Asistent prema ukusu klijenta bira mirise koje imate na zalihama. Pored tačnih podudaranja, predlaže i nove opcije sličnog mirisnog profila.",
+      "uk": "Асистент добирає наявні аромати під уподобання клієнта. Він шукає не лише точні збіги, а й нові варіанти зі схожим ароматичним профілем.",
+      "de": "Der Assistent gleicht die Vorlieben eines Kunden mit den verfügbaren Düften ab. Neben exakten Treffern schlägt er auch neue Düfte mit ähnlichem Duftprofil vor."
     }
   }
 }
