@@ -42,6 +42,36 @@
     }
   ],
   "copy": {
+    "Seven screens from the working app, shown on iPhone. The screenshots use fictional demo data.": {
+      "ru": "Семь экранов рабочего приложения на iPhone. На скриншотах вымышленные данные.",
+      "cnr": "Sedam ekrana aplikacije na iPhone-u. Na snimcima ekrana su izmišljeni podaci.",
+      "uk": "Сім екранів робочого застосунку на iPhone. На знімках екрана вигадані дані.",
+      "de": "Sieben Ansichten der App auf dem iPhone. Die Screenshots zeigen fiktive Beispieldaten."
+    },
+    "Orders": {
+      "ru": "Заказы",
+      "cnr": "Narudžbe",
+      "uk": "Замовлення",
+      "de": "Bestellungen"
+    },
+    "View the full-size Orders screenshot": {
+      "ru": "Открыть скриншот заказов в полном размере",
+      "cnr": "Otvori snimak ekrana narudžbi u punoj veličini",
+      "uk": "Відкрити знімок екрана замовлень у повному розмірі",
+      "de": "Screenshot der Bestellungen in Originalgröße öffnen"
+    },
+    "ParfOS orders screen with filters, order status and a fictional order.": {
+      "ru": "Экран заказов ParfOS с фильтрами, статусом и примером вымышленного заказа.",
+      "cnr": "Ekran narudžbi u ParfOS-u s filterima, statusom i primjerom izmišljene narudžbe.",
+      "uk": "Екран замовлень ParfOS із фільтрами, статусом і прикладом вигаданого замовлення.",
+      "de": "Bestellübersicht in ParfOS mit Filtern, Bestellstatus und einer fiktiven Bestellung."
+    },
+    "Find orders by number and filter them by status or date.": {
+      "ru": "Находите заказы по номеру и фильтруйте их по статусу или дате.",
+      "cnr": "Pronađite narudžbe po broju i filtrirajte ih po statusu ili datumu.",
+      "uk": "Знаходьте замовлення за номером і фільтруйте їх за статусом або датою.",
+      "de": "Bestellungen nach Nummer suchen und nach Status oder Datum filtern."
+    },
     "Actogram in pictures": {
       "ru": "Actogram в иллюстрациях",
       "cnr": "Actogram u slikama",
@@ -527,12 +557,6 @@
       "cnr": "Kako izgleda ParfOS",
       "uk": "Усередині ParfOS",
       "de": "Ein Blick in ParfOS"
-    },
-    "Six screens from the working app, shown on iPhone. The screenshots use fictional demo data.": {
-      "ru": "Шесть экранов рабочего приложения на iPhone. Данные на скриншотах вымышленные.",
-      "cnr": "Šest ekrana aplikacije na iPhone-u. Podaci na snimcima ekrana su izmišljeni.",
-      "uk": "Шість екранів робочого застосунку на iPhone. Дані на знімках екрана вигадані.",
-      "de": "Sechs Ansichten der laufenden App auf dem iPhone. Die Screenshots enthalten fiktive Demodaten."
     },
     "Dashboard": {
       "ru": "Дашборд",
