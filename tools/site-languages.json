@@ -42,6 +42,42 @@
     }
   ],
   "copy": {
+    "Actogram in pictures": {
+      "ru": "Actogram в иллюстрациях",
+      "cnr": "Actogram u slikama",
+      "uk": "Actogram в ілюстраціях",
+      "de": "Actogram in Bildern"
+    },
+    "Visual language of the timeline": {
+      "ru": "Как читать спираль",
+      "cnr": "Kako čitati spiralu",
+      "uk": "Як читати спіраль",
+      "de": "Die Spirale lesen"
+    },
+    "Patterns of sleep and activity": {
+      "ru": "Разные ритмы сна и активности",
+      "cnr": "Različiti ritmovi sna i aktivnosti",
+      "uk": "Різні ритми сну й активності",
+      "de": "Unterschiedliche Schlaf- und Aktivitätsrhythmen"
+    },
+    "How the shape evolves": {
+      "ru": "Как меняется форма спирали",
+      "cnr": "Kako se mijenja oblik spirale",
+      "uk": "Як змінюється форма спіралі",
+      "de": "Wie sich die Form der Spirale verändert"
+    },
+    "Camera perspectives": {
+      "ru": "Ракурсы камеры",
+      "cnr": "Uglovi kamere",
+      "uk": "Ракурси камери",
+      "de": "Kameraperspektiven"
+    },
+    "Interface and controls": {
+      "ru": "Интерфейс и управление",
+      "cnr": "Interfejs i kontrole",
+      "uk": "Інтерфейс і керування",
+      "de": "Oberfläche und Steuerung"
+    },
     "AI Automation for Small Businesses | Andy Horn": {
       "ru": "ИИ-автоматизация для малого бизнеса | Andy Horn",
       "cnr": "AI automatizacija za mala preduzeća | Andy Horn",
