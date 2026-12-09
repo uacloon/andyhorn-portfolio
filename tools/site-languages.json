@@ -1115,6 +1115,66 @@
       "cnr": "Asistent prema ukusu klijenta bira mirise koje imate na zalihama. Pored tačnih podudaranja, predlaže i nove opcije sličnog mirisnog profila.",
       "uk": "Асистент добирає наявні аромати під уподобання клієнта. Він шукає не лише точні збіги, а й нові варіанти зі схожим ароматичним профілем.",
       "de": "Der Assistent gleicht die Vorlieben eines Kunden mit den verfügbaren Düften ab. Neben exakten Treffern schlägt er auch neue Düfte mit ähnlichem Duftprofil vor."
+    },
+    "Custom Web Apps for Small Businesses in Montenegro | Andy Horn": {
+      "ru": "Разработка веб-приложений для малого бизнеса в Черногории | Andy Horn",
+      "cnr": "Izrada veb aplikacija za mala preduzeća u Crnoj Gori | Andy Horn",
+      "uk": "Розробка вебзастосунків для малого бізнесу в Чорногорії | Andy Horn",
+      "de": "Individuelle Web-Apps für kleine Unternehmen in Montenegro | Andy Horn"
+    },
+    "Custom web apps for small businesses in Montenegro": {
+      "ru": "Разработка веб-приложений для малого бизнеса в Черногории",
+      "cnr": "Veb aplikacije po mjeri za mala preduzeća u Crnoj Gori",
+      "uk": "Розробка вебзастосунків для малого бізнесу в Чорногорії",
+      "de": "Individuelle Web-Apps für kleine Unternehmen in Montenegro"
+    },
+    "If customer requests live in chats and orders and stock live in separate spreadsheets, I build a web app that brings the workflow into one place.": {
+      "ru": "Если заявки приходят в мессенджеры, а заказы и остатки живут в разных таблицах, я собираю этот процесс в одном веб-приложении.",
+      "cnr": "Ako upiti kupaca stižu u četu, a narudžbe i zalihe vodite u odvojenim tabelama, pravim veb aplikaciju koja objedinjuje taj posao.",
+      "uk": "Якщо заявки надходять у месенджери, а замовлення й залишки ведуться в різних таблицях, я об’єдную цей процес в одному вебзастосунку.",
+      "de": "Wenn Anfragen im Chat eingehen und Bestellungen und Bestände in getrennten Tabellen stehen, fasse ich den Ablauf in einer Web-App zusammen."
+    },
+    "What we can build first": {
+      "ru": "С чего можно начать",
+      "cnr": "Šta možemo prvo napraviti",
+      "uk": "З чого можна почати",
+      "de": "Was wir zuerst umsetzen können"
+    },
+    "Start with one screen: see who placed an order, what is in stock and what is ready for pickup. If your current tools already do most of the job, connecting them may be simpler than building a new app.": {
+      "ru": "Начнём с одного экрана: кто сделал заказ, что есть в наличии и что готово к выдаче. Если нынешние инструменты уже решают большую часть задачи, их может быть проще связать между собой, чем строить новое приложение.",
+      "cnr": "Počnimo od jednog ekrana: ko je naručio, šta je na zalihama i šta je spremno za preuzimanje. Ako postojeći alati već rješavaju veći dio posla, možda ih je lakše povezati nego praviti novu aplikaciju.",
+      "uk": "Почнімо з одного екрана: хто зробив замовлення, що є в наявності й що готове до видачі. Якщо наявні інструменти вже виконують більшу частину роботи, їх може бути простіше зв’язати, ніж створювати новий застосунок.",
+      "de": "Beginnen wir mit einer Ansicht: Wer hat bestellt, was ist auf Lager und was liegt zur Abholung bereit? Wenn vorhandene Werkzeuge den größten Teil schon abdecken, ist es oft einfacher, sie zu verbinden, als eine neue App zu bauen."
+    },
+    "A working example: ParfOS": {
+      "ru": "Рабочий пример: ParfOS",
+      "cnr": "Primjer iz prakse: ParfOS",
+      "uk": "Робочий приклад: ParfOS",
+      "de": "Ein Praxisbeispiel: ParfOS"
+    },
+    "I built ParfOS for my own perfume decant business. It brings customer records, orders, sales and stock into one workspace. The product page shows the interface with sample data.": {
+      "ru": "Я сделал ParfOS для своего сервиса распива парфюмерии. Карточки клиентов, заказы, продажи и остатки собраны в одном месте. На странице продукта можно посмотреть интерфейс на демонстрационных данных.",
+      "cnr": "Napravio sam ParfOS za svoj posao prodaje točenih parfema. Podaci o kupcima, narudžbe, prodaja i zalihe su na jednom mjestu. Stranica proizvoda prikazuje interfejs sa oglednim podacima.",
+      "uk": "Я створив ParfOS для свого бізнесу з розпиву парфумів. Картки клієнтів, замовлення, продажі й залишки зібрані в одному просторі. На сторінці продукту можна переглянути інтерфейс із демонстраційними даними.",
+      "de": "Ich habe ParfOS für mein eigenes Geschäft mit Parfümabfüllungen entwickelt. Kundenprofile, Bestellungen, Verkäufe und Lagerbestände sind an einem Ort. Die Produktseite zeigt die Oberfläche mit Beispieldaten."
+    },
+    "What to send me": {
+      "ru": "Что мне прислать",
+      "cnr": "Šta da mi pošaljete",
+      "uk": "Що мені надіслати",
+      "de": "Was Sie mir schicken können"
+    },
+    "Tell me where requests come in, who handles them and what gets copied by hand. A short example is enough; please leave out customer names and contact details.": {
+      "ru": "Расскажи, откуда приходят заявки, кто их обрабатывает и что приходится переносить вручную. Достаточно короткого примера без имён и контактов клиентов.",
+      "cnr": "Recite mi odakle stižu upiti, ko ih obrađuje i šta unosite ručno. Dovoljan je kratak primjer bez imena i kontakata kupaca.",
+      "uk": "Розкажіть, звідки надходять заявки, хто їх опрацьовує і що доводиться переносити вручну. Досить короткого прикладу без імен та контактів клієнтів.",
+      "de": "Beschreiben Sie, wo Anfragen eingehen, wer sie bearbeitet und was von Hand übertragen wird. Ein kurzes Beispiel ohne Namen und Kontaktdaten von Kunden reicht."
+    },
+    "Explore custom web app development": {
+      "ru": "Подробнее о разработке приложений",
+      "cnr": "Više o izradi aplikacija",
+      "uk": "Більше про розробку застосунків",
+      "de": "Mehr zur Entwicklung individueller Web-Apps"
     }
   }
 }
