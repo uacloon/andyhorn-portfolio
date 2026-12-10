@@ -1175,6 +1175,42 @@
       "cnr": "Više o izradi aplikacija",
       "uk": "Більше про розробку застосунків",
       "de": "Mehr zur Entwicklung individueller Web-Apps"
+    },
+    "ParfOS | Inventory, Orders & Sales for Perfume Decant Businesses": {
+      "ru": "ParfOS | Учёт распива парфюмерии: остатки, заказы и продажи",
+      "cnr": "ParfOS | Zalihe, narudžbe i prodaja za prodavce dekanta parfema",
+      "uk": "ParfOS | Облік розпиву парфумів: залишки, замовлення й продажі",
+      "de": "ParfOS | Bestand, Bestellungen und Verkäufe für Parfüm-Abfüllungen"
+    },
+    "Track remaining perfume in milliliters and manage decant orders, sales and customer preferences in one workspace with ParfOS.": {
+      "ru": "ParfOS помогает вести учёт распива парфюмерии: остатки в миллилитрах, заказы, продажи и предпочтения клиентов в одном приложении.",
+      "cnr": "Uz ParfOS pratite zalihe parfema u mililitrima, narudžbe dekanta, prodaju i želje kupaca na jednom mjestu.",
+      "uk": "ParfOS допомагає вести облік розпиву парфумів: залишки в мілілітрах, замовлення, продажі та вподобання клієнтів в одному застосунку.",
+      "de": "Mit ParfOS verwaltest du Parfümbestände in Millilitern, Bestellungen von Abfüllungen, Verkäufe und Kundenwünsche an einem Ort."
+    },
+    "How to track perfume decants: stock in ml, orders and sales": {
+      "ru": "Как вести учёт распива: остатки в миллилитрах, заказы и продажи",
+      "cnr": "Kako voditi evidenciju dekanta: zalihe u mililitrima, narudžbe i prodaja",
+      "uk": "Як вести облік розпиву: залишки в мілілітрах, замовлення й продажі",
+      "de": "Parfüm-Abfüllungen verwalten: Bestand in Millilitern, Bestellungen und Verkäufe"
+    },
+    "Track the liquid in the source bottle, not just the number of bottles. If you sell 5 ml from a full 100 ml bottle, you have 95 ml left. In ParfOS you can check remaining stock, see which orders are still open and review completed sales in the same workspace.": {
+      "ru": "При распиве важно знать не только количество флаконов, но и сколько миллилитров осталось в каждом. Если продали 5 мл из полного флакона на 100 мл, остаток — 95 мл. В ParfOS можно посмотреть остатки, найти открытые заказы и проверить завершённые продажи в одном приложении.",
+      "cnr": "Kod prodaje dekanta nije važan samo broj bočica, već i koliko je mililitara ostalo u svakoj. Ako prodate 5 ml iz pune bočice od 100 ml, ostaje 95 ml. U ParfOS-u na jednom mjestu možete provjeriti zalihe, otvorene narudžbe i završene prodaje.",
+      "uk": "Для розпиву важливо знати не лише кількість флаконів, а й скільки мілілітрів залишилося в кожному. Якщо продали 5 мл із повного флакона на 100 мл, залишок — 95 мл. У ParfOS можна в одному застосунку переглянути залишки, відкриті замовлення й завершені продажі.",
+      "de": "Beim Abfüllen zählt nicht nur die Zahl der Flakons, sondern auch der Inhalt. Verkaufst du 5 ml aus einem vollen 100-ml-Flakon, bleiben 95 ml übrig. In ParfOS siehst du Restbestände, offene Bestellungen und abgeschlossene Verkäufe an einem Ort."
+    },
+    "How to stop losing orders from Instagram and WhatsApp": {
+      "ru": "Как не терять заказы, если клиенты пишут в Instagram и WhatsApp",
+      "cnr": "Kako da ne gubite narudžbe koje stižu preko Instagrama i WhatsAppa",
+      "uk": "Як не губити замовлення, якщо клієнти пишуть в Instagram і WhatsApp",
+      "de": "Keine Bestellungen aus Instagram und WhatsApp mehr verlieren"
+    },
+    "Keep one order list even if customers use different chats. Start with the customer, item, stock and order status so you know what is new, paid or ready for pickup. I can help connect the tools you already use or build a web app if one shared list is not enough.": {
+      "ru": "Даже если клиенты пишут в разных чатах, ведите один список заказов. Для начала достаточно видеть, кто заказал, что есть в наличии и какие заказы новые, оплачены или готовы к выдаче. Я могу связать ваши текущие инструменты или разработать веб-приложение, если одного списка уже не хватает.",
+      "cnr": "Vodite jedan spisak narudžbi čak i kada kupci pišu u različitim razgovorima. Za početak pratite kupca, proizvod, zalihe i status: novo, plaćeno ili spremno za preuzimanje. Mogu povezati alate koje već koristite ili napraviti veb aplikaciju ako jedan spisak više nije dovoljan.",
+      "uk": "Навіть якщо клієнти пишуть у різних чатах, ведіть один список замовлень. Для початку достатньо бачити, хто замовив, що є в наявності та які замовлення нові, оплачені чи готові до видачі. Я можу зв’язати ваші наявні інструменти або розробити вебзастосунок, якщо одного списку вже замало.",
+      "de": "Führe eine gemeinsame Bestellliste, auch wenn Kunden in verschiedenen Chats schreiben. Halte fest, wer was bestellt hat, was vorrätig ist und welche Aufträge neu, bezahlt oder abholbereit sind. Ich kann deine vorhandenen Werkzeuge verbinden oder eine Web-App entwickeln, wenn eine gemeinsame Liste nicht mehr ausreicht."
     }
   }
 }
