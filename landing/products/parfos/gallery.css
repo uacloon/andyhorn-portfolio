@@ -28,3 +28,5 @@
 
 .parfos-hero-link{display:inline-flex;align-items:center;margin-top:.8rem;min-height:44px;color:#e4f0e4;font-weight:700;text-underline-offset:.28em}
 .parfos-hero-link:hover{text-decoration-thickness:.13em}
+
+.parfos-hero-actions{display:flex;flex-wrap:wrap;column-gap:1.5rem}

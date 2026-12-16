@@ -57,6 +57,9 @@ function render(raw, route, locale) {
   page = page.replace(/\b(content|aria-label|alt)="([^"]*)"/g, (whole, attr, value) =>
     attr + '="' + escapeHtml(translate(locale, value, 'meta')) + '"');
   page = page.replace(/\b(href|src)="([^"]*)"/g, (whole, attr, link) => {
+    if (attr === 'href' && link === 'https://parfos.app/' && ['ru', 'uk'].includes(locale.tag)) {
+      return attr + '="https://parfos.app/' + locale.tag + '/"';
+    }
     if (link.startsWith('mailto:')) {
       const email = new URL(link);
       email.searchParams.set('subject', locale.subject);

@@ -996,6 +996,12 @@
       "uk": "ParfOS допомагає керувати сервісом розпиву парфумів. Персональний ШІ-асистент підказує, які аромати запропонувати конкретному клієнту, перевіряє залишки й записує завершений продаж після підтвердження.",
       "de": "ParfOS ist ein Arbeitsbereich für den Verkauf von Parfümabfüllungen mit einem persönlichen KI-Assistenten. Er empfiehlt passende Düfte, prüft den Lagerbestand und kann abgeschlossene Verkäufe nach Ihrer Bestätigung erfassen."
     },
+    "Visit the ParfOS website": {
+      "ru": "Перейти на сайт ParfOS",
+      "cnr": "Posjetite sajt ParfOS",
+      "uk": "Перейти на сайт ParfOS",
+      "de": "Zur ParfOS-Website"
+    },
     "See what the AI assistant can do": {
       "ru": "Что умеет ИИ-ассистент",
       "cnr": "Pogledajte šta AI asistent može da uradi",
