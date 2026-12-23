@@ -1,4 +1,4 @@
-import { cp, mkdir, readFile, rm, stat, writeFile } from 'node:fs/promises';
+import { cp, mkdir, readFile, readdir, rm, stat, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -10,6 +10,7 @@ const routes = ['/', '/services/custom-web-apps/', '/products/', '/products/parf
 const extensions = new Set(routes);
 const brandNames = new Set(['Andy Horn', 'ParfOS', 'Actogram']);
 const translations = new Map(Object.entries(copy));
+const parfosScreenAssets = new Set(await readdir(join(source, 'products/parfos/screens')));
 const escapeHtml = (value) => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const localizedPath = (locale, route) => (locale.prefix ? '/' + locale.prefix : '') + route;
 const htmlFile = (route) => route.endsWith('.html') ? route.slice(1) : route.slice(1) + 'index.html';
@@ -67,7 +68,13 @@ function render(raw, route, locale) {
     }
     if (link.startsWith('#') || /^[a-z]+:/i.test(link) || link.startsWith('//')) return whole;
     const resolved = new URL(link, origin + route);
-    const pathname = extensions.has(resolved.pathname) ? localizedPath(locale, resolved.pathname) : resolved.pathname;
+    let pathname = extensions.has(resolved.pathname) ? localizedPath(locale, resolved.pathname) : resolved.pathname;
+    if (route === '/products/parfos/' && pathname.startsWith('/products/parfos/screens/') && pathname.endsWith('.webp')) {
+      const filename = pathname.split('/').at(-1);
+      const imageLocale = ['ru', 'uk'].includes(locale.tag) ? locale.tag : 'en';
+      const translatedFilename = filename.replace(/\.webp$/, '-' + imageLocale + '.webp');
+      if (parfosScreenAssets.has(translatedFilename)) pathname = pathname.replace(filename, translatedFilename);
+    }
     return attr + '="' + escapeHtml(pathname + resolved.search + resolved.hash) + '"';
   });
   if (!notFound) {
