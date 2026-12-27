@@ -1,3 +1,7 @@
+## 2026-12-27 — Collaboration contact/footer refinement
+
+Owner feedback: bottom contact button too heavy and footer feels disjointed. Replaced only the lower button with a compact outlined pill, grouped the brand and tagline in a coherent dark footer with a subtle separator and aligned home link. Portfolio and existing hero unchanged pending owner curation. Build 35 pages; 40 Chromium/WebKit cases passed, including localized contact and home href, touch target, footer and responsive layouts. Visually reviewed Russian mobile and desktop.
+
 ## 2026-12-27 — Collaboration presentation
 
 New standalone /collaboration/ route plus RU, ME, UK and DE versions, localized canonical/hreflang and contact subjects, homepage navigation link, original AI landing and all product pages otherwise unchanged. Real owner-authorized Essence Parf promotion visuals (Drive), three published Upwork portfolio covers with no personal contacts, existing public ParfOS and Actogram demonstration covers, silent 9.6s work montage, four anonymized actual 5/5 Upwork excerpts (translated versions explicitly marked), metrics verified 27 Dec: 73 completed contracts, 47 ratings/reviews, 100% Job Success, 4.99/5, 10+ years commercial experience. No client names, private data, unknown results or simulated review screenshots. Contact uses existing public website email. Base 1c27b6b7a52b659b7304f73191f924f9d2fc3e49.

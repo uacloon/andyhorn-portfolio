@@ -46,12 +46,26 @@ try{
       assert(await img.evaluate(e=>e.naturalWidth>0&&e.naturalHeight>0));
     }
     await page.evaluate(()=>window.scrollTo(0,0));
-    const overflow=await page.evaluate(()=>({wide:document.documentElement.scrollWidth-innerWidth,els:[...document.querySelectorAll('main *,header *')].filter(e=>e.getBoundingClientRect().right>innerWidth+1||e.getBoundingClientRect().left<-1).filter(e=>getComputedStyle(e).position!=='absolute').slice(0,6).map(e=>e.className||e.tagName)}));
+    const overflow=await page.evaluate(()=>({wide:document.documentElement.scrollWidth-innerWidth,els:[...document.querySelectorAll('main *,header *,footer *')].filter(e=>e.getBoundingClientRect().right>innerWidth+1||e.getBoundingClientRect().left<-1).filter(e=>getComputedStyle(e).position!=='absolute').slice(0,6).map(e=>e.className||e.tagName)}));
     assert(overflow.wide<=1,JSON.stringify({name,lang,width,overflow}));
     assert.equal(await page.locator('.site-language a').count(),5);
     await page.locator('.site-language summary').click();assert(await page.locator('.site-language ul').isVisible());await page.locator('.site-language summary').click();
     const email=await page.locator('.collab-email').getAttribute('href');assert(email.startsWith('mailto:andyhorn.me@gmail.com?subject='));
     assert(!email.includes('Automation%20project'));
+    const contact=page.locator('.collab-contact-card .collab-button');
+    assert.equal(await contact.getAttribute('href'),email);
+    await contact.scrollIntoViewIfNeeded();
+    const dims=await contact.evaluate(e=>({w:e.getBoundingClientRect().width,h:e.getBoundingClientRect().height,container:e.parentElement.getBoundingClientRect().width,bg:getComputedStyle(e).backgroundColor,radius:parseFloat(getComputedStyle(e).borderRadius)}));
+    assert(dims.h>=44&&dims.w<=dims.container&&dims.bg==='rgba(0, 0, 0, 0)'&&dims.radius>=20,JSON.stringify({name,lang,width,dims}));
+    assert.equal(await page.locator('.collab-footer-inner').count(),1);
+    assert(await page.locator('.collab-footer-identity .brand').isVisible());
+    assert(await page.locator('.collab-footer-home').isVisible());
+    assert.equal(await page.locator('.collab-footer-home').getAttribute('href'),'/'+prefix);
+    if(lang==='ru'&&(width===390||width===1440)&&name==='Chromium'){
+      await page.evaluate(()=>window.scrollTo(0,document.documentElement.scrollHeight));
+      await page.screenshot({path:'test-results/collaboration/footer-'+width+'.png'});
+    }
+    await page.evaluate(()=>window.scrollTo(0,0));
     assert.equal(errors.length,0,errors.join('\n'));
     if(lang==='ru'&&(width===390||width===1440)&&name==='Chromium'){
      await page.screenshot({path:'test-results/collaboration/hero-'+width+'.png'});
