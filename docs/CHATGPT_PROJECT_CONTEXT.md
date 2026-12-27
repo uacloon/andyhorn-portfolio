@@ -1,3 +1,8 @@
+## 2026-12-27 — Collaboration presentation
+
+New standalone /collaboration/ route plus RU, ME, UK and DE versions, localized canonical/hreflang and contact subjects, homepage navigation link, original AI landing and all product pages otherwise unchanged. Real owner-authorized Essence Parf promotion visuals (Drive), three published Upwork portfolio covers with no personal contacts, existing public ParfOS and Actogram demonstration covers, silent 9.6s work montage, four anonymized actual 5/5 Upwork excerpts (translated versions explicitly marked), metrics verified 27 Dec: 73 completed contracts, 47 ratings/reviews, 100% Job Success, 4.99/5, 10+ years commercial experience. No client names, private data, unknown results or simulated review screenshots. Contact uses existing public website email. Base 1c27b6b7a52b659b7304f73191f924f9d2fc3e49.
+Validation: 35 generated indexable pages, 40 local Chromium/WebKit cases (5 locales, 320/390/768/1440), no overflow, valid images, language selectors, nav, contact subjects, both engines play 9.6s MP4. Visually reviewed and corrected aspect ratios/mobile header/hero; 74 original source pages and assets compared; only five homepage variants differ by navigation. Existing Cloudflare Pages main build. No new services or paid resources.
+ 
 # Andy Horn website
 
 2026-12-16: Added a clearly labeled link from the ParfOS case study to the public product website parfos.app, not the application's sign-in. EN, DE, and ME go to the English landing; RU and UK go to their respective translations. Existing assistant and product navigation remain unchanged.

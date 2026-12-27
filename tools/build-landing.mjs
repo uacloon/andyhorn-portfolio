@@ -6,10 +6,11 @@ const source = fileURLToPath(new URL('../landing/', import.meta.url));
 const target = fileURLToPath(new URL('../dist/', import.meta.url));
 const { languages, copy } = JSON.parse(await readFile(new URL('./site-languages.json', import.meta.url), 'utf8'));
 const origin = 'https://andyhorn.me';
-const routes = ['/', '/services/custom-web-apps/', '/products/', '/products/parfos/', '/products/parfos/assistant/', '/products/actogram/'];
+const routes = ['/', '/collaboration/', '/services/custom-web-apps/', '/products/', '/products/parfos/', '/products/parfos/assistant/', '/products/actogram/'];
 const extensions = new Set(routes);
-const brandNames = new Set(['Andy Horn', 'ParfOS', 'Actogram']);
-const translations = new Map(Object.entries(copy));
+const brandNames = new Set(['Andy Horn', 'ParfOS', 'Actogram', 'Essence Parf', 'Upwork']);
+const collaborationCopy = JSON.parse(await readFile(new URL("./collaboration-copy.json", import.meta.url), "utf8"));
+const translations = new Map(Object.entries({...copy, ...collaborationCopy}));
 const parfosScreenAssets = new Set(await readdir(join(source, 'products/parfos/screens')));
 const escapeHtml = (value) => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const localizedPath = (locale, route) => (locale.prefix ? '/' + locale.prefix : '') + route;
@@ -63,7 +64,7 @@ function render(raw, route, locale) {
     }
     if (link.startsWith('mailto:')) {
       const email = new URL(link);
-      email.searchParams.set('subject', locale.subject);
+      email.searchParams.set('subject', route === '/collaboration/' ? translate(locale, 'Collaboration inquiry') : locale.subject);
       return attr + '="' + escapeHtml(email.href.replaceAll('+', '%20')) + '"';
     }
     if (link.startsWith('#') || /^[a-z]+:/i.test(link) || link.startsWith('//')) return whole;

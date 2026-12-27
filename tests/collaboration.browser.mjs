@@ -1,0 +1,66 @@
+import assert from 'node:assert/strict';
+import { createServer } from 'node:http';
+import { readFile, stat, mkdir } from 'node:fs/promises';
+import { join, extname, resolve } from 'node:path';
+import { chromium, webkit } from '@playwright/test';
+const root=resolve('dist');
+const types={'.html':'text/html; charset=utf-8','.css':'text/css','.webp':'image/webp','.jpg':'image/jpeg','.svg':'image/svg+xml','.mp4':'video/mp4','.xml':'application/xml'};
+const server=createServer(async(req,res)=>{
+ try{
+  const p=decodeURIComponent(new URL(req.url,'http://localhost').pathname);
+  let full=resolve(root,'.'+p);if(!full.startsWith(root+'\\')&&!full.startsWith(root+'/')&&full!==root)throw Error('outside');
+  if((await stat(full)).isDirectory())full=join(full,'index.html');
+  const data=await readFile(full);
+  res.writeHead(200,{'Content-Type':types[extname(full)]||'application/octet-stream','Content-Length':data.length});res.end(data);
+ }catch{res.writeHead(404);res.end('not found')}
+});
+await new Promise(r=>server.listen(0,'127.0.0.1',r));
+const url='http://127.0.0.1:'+server.address().port;
+const locales=[['','en'],['ru/','ru'],['me/','cnr'],['uk/','uk'],['de/','de']];
+await mkdir('test-results/collaboration',{recursive:true});
+try{
+ for(const [name,engine] of [['Chromium',chromium],['WebKit',webkit]]){
+  const browser=await engine.launch();
+  try{for(const [prefix,lang] of locales){
+   for(const width of [320,390,768,1440]){
+    const page=await browser.newPage({viewport:{width,height:844},reducedMotion:'reduce'});
+    const errors=[];page.on('pageerror',e=>errors.push(String(e)));page.on('response',r=>{if(r.status()>=400)errors.push(r.status()+' '+r.url())});
+    await page.route('**/*',r=>r.request().url().startsWith(url)?r.continue():r.abort());
+    const path='/'+prefix+'collaboration/';
+    assert.equal((await page.goto(url+path)).status(),200);
+    assert.equal(await page.locator('html').getAttribute('lang'),lang);
+    assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'),'https://andyhorn.me'+path);
+    assert.equal(await page.locator('link[rel=alternate]').count(),6);
+    assert.equal(await page.locator('h1').count(),1);
+    assert(await page.locator('h1').isVisible());
+    assert.equal(await page.locator('.collab-services article').count(),3);
+    assert.equal(await page.locator('.collab-review').count(),4);
+    assert.equal(await page.locator('.collab-review-stars').count(),4);
+    assert.equal(await page.locator('.collab-proof-strip strong').allTextContents().then(a=>a.join('|')),'10+|73|47|100%');
+    assert.equal(await page.locator('.collab-rating strong').textContent(),'4.99 / 5');
+    assert.equal(await page.locator('video[controls][muted][playsinline]').count(),1);
+    assert(await page.locator('video source').getAttribute('src'));
+    for(const img of await page.locator('main img').all()){
+      await img.scrollIntoViewIfNeeded();
+      await img.evaluate(async e=>{for(let i=0;i<60;i++){if(e.complete&&e.naturalWidth>0)return;await new Promise(r=>setTimeout(r,50));}throw Error("Image not loaded: "+e.src);});
+      assert(await img.evaluate(e=>e.naturalWidth>0&&e.naturalHeight>0));
+    }
+    await page.evaluate(()=>window.scrollTo(0,0));
+    const overflow=await page.evaluate(()=>({wide:document.documentElement.scrollWidth-innerWidth,els:[...document.querySelectorAll('main *,header *')].filter(e=>e.getBoundingClientRect().right>innerWidth+1||e.getBoundingClientRect().left<-1).filter(e=>getComputedStyle(e).position!=='absolute').slice(0,6).map(e=>e.className||e.tagName)}));
+    assert(overflow.wide<=1,JSON.stringify({name,lang,width,overflow}));
+    assert.equal(await page.locator('.site-language a').count(),5);
+    await page.locator('.site-language summary').click();assert(await page.locator('.site-language ul').isVisible());await page.locator('.site-language summary').click();
+    const email=await page.locator('.collab-email').getAttribute('href');assert(email.startsWith('mailto:andyhorn.me@gmail.com?subject='));
+    assert(!email.includes('Automation%20project'));
+    assert.equal(errors.length,0,errors.join('\n'));
+    if(lang==='ru'&&(width===390||width===1440)&&name==='Chromium'){
+     await page.screenshot({path:'test-results/collaboration/hero-'+width+'.png'});
+     await page.screenshot({path:'test-results/collaboration/full-'+width+'.png',fullPage:true});
+    }
+    await page.goto(url+'/'+prefix);assert(await page.locator('header nav a[href$="collaboration/"]').isVisible());
+    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),JSON.stringify({home:lang,width,name}));
+    await page.close();console.log(name,lang,width,'PASS');
+   }
+  }}finally{await browser.close()}
+ }
+}finally{await new Promise(r=>server.close(r))}
