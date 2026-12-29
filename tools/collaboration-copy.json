@@ -736,5 +736,47 @@
     "uk": "Коротке пояснення",
     "cnr": "Kratko objašnjenje",
     "de": "Kurze Erklärung"
+  },
+"Original product videography and editing": {
+    "ru": "Предметная видеосъёмка и монтаж",
+    "uk": "Предметна відеозйомка та монтаж",
+    "cnr": "Snimanje i montaža videa proizvoda",
+    "de": "Produktvideografie und Schnitt"
+  },
+  "Aldebaran": {
+    "ru": "Aldebaran",
+    "uk": "Aldebaran",
+    "cnr": "Aldebaran",
+    "de": "Aldebaran"
+  },
+  "Filmed and edited without AI-generated imagery or graphic design.": {
+    "ru": "Реальная съёмка и монтаж, без AI-генерации и графического дизайна.",
+    "uk": "Реальна зйомка та монтаж, без ШІ-генерації та графічного дизайну.",
+    "cnr": "Stvarno snimanje i montaža, bez AI-generisanih slika ili grafičkog dizajna.",
+    "de": "Gefilmt und geschnitten, ohne KI-generierte Bilder oder Grafikdesign."
+  },
+  "Watch the video": {
+    "ru": "Посмотреть ролик",
+    "uk": "Переглянути відео",
+    "cnr": "Pogledajte video",
+    "de": "Video ansehen"
+  },
+"Actogram videos": {
+    "ru": "Видео о проекте Actogram",
+    "uk": "Відео про проєкт Actogram",
+    "cnr": "Videozapisi o projektu Actogram",
+    "de": "Videos zu Actogram"
+  },
+"Actogram demo": {
+    "ru": "Демонстрация Actogram",
+    "uk": "Демонстрація Actogram",
+    "cnr": "Demonstracija Actogram",
+    "de": "Actogram-Demonstration"
+  },
+  "Actogram explanation": {
+    "ru": "Краткое объяснение Actogram",
+    "uk": "Коротке пояснення Actogram",
+    "cnr": "Kratko objašnjenje Actogram",
+    "de": "Actogram-Erklärung"
   }
 }

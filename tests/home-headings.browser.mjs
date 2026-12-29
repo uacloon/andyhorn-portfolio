@@ -25,7 +25,7 @@ try{
       for(const prefix of ['','ru/','me/','uk/','de/']){
         for(const width of [320,390,768,1440,...(prefix==='ru/'?[1498]:[])]){
           const page=await browser.newPage({viewport:{width,height:844},reducedMotion:'reduce'});
-          await page.route('**/*',r=>r.request().url().startsWith(url)?r.continue():r.abort());
+          await page.route('**/*',r=>r.request().url().startsWith(url)?r.continue():r.request().url().startsWith('https://www.youtube-nocookie.com/embed/')?r.fulfill({status:200,contentType:'text/html',body:'<!doctype html><title>Test embed</title>'}):r.abort());
           assert.equal((await page.goto(url+'/'+prefix)).status(),200);
           const result=await page.evaluate(()=>{
             const heading=document.querySelector('.approach h2');
@@ -41,11 +41,11 @@ try{
           assert(result.overflow<=1,JSON.stringify({name,prefix,width,result}));
           if(prefix==='ru/'&&[390,1498].includes(width)&&name==='Chromium')await page.locator('.approach').screenshot({path:'test-results/home-headings/ru-'+width+'.png'});
           assert.equal((await page.goto(url+'/'+prefix+'products/actogram/')).status(),200);
-          const links=await page.locator('.actogram-video-links a').evaluateAll(els=>els.map(e=>({href:e.getAttribute('href'),target:e.target,rel:e.rel,height:e.getBoundingClientRect().height})));
-          assert.deepEqual(links.map(e=>e.href),['https://www.youtube.com/watch?v=6zYmD7kdd5s','https://www.youtube.com/watch?v=HdMlgAPcyjs']);
-          assert(links.every(e=>e.height>=44&&e.target==='_blank'&&e.rel.includes('noopener')));
+          assert.deepEqual(await page.locator('.actogram-video-grid iframe').evaluateAll(els=>els.map(e=>e.getAttribute('src'))),['https://www.youtube-nocookie.com/embed/6zYmD7kdd5s','https://www.youtube-nocookie.com/embed/HdMlgAPcyjs']);
+          assert.equal(await page.locator('.actogram-video-grid iframe[loading=lazy][allowfullscreen]').count(),2);
+          assert(await page.locator('.actogram-video-grid iframe').evaluateAll(els=>els.every(e=>Math.abs(e.getBoundingClientRect().width/e.getBoundingClientRect().height-16/9)<.01)));
           assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),JSON.stringify({product:prefix,name,width}));
-          assert.equal(await page.locator('iframe,video').count(),0);
+          assert.equal(await page.locator('iframe').count(),2);
           await page.close();console.log(name,prefix||'en',width,'PASS');
         }
       }

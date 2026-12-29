@@ -56,7 +56,7 @@ function render(raw, route, locale) {
     if (!/[A-Za-z]/.test(key) || brandNames.has(key)) return whole;
     return '>' + value.replace(key, escapeHtml(translate(locale, key))) + '<';
   });
-  page = page.replace(/\b(content|aria-label|alt)="([^"]*)"/g, (whole, attr, value) =>
+  page = page.replace(/\b(content|aria-label|alt|title)="([^"]*)"/g, (whole, attr, value) =>
     attr + '="' + escapeHtml(translate(locale, value, 'meta')) + '"');
   page = page.replace(/\b(href|src)="([^"]*)"/g, (whole, attr, link) => {
     if (attr === 'href' && link === 'https://parfos.app/' && ['ru', 'uk'].includes(locale.tag)) {

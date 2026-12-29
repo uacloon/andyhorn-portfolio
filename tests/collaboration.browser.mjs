@@ -25,7 +25,7 @@ try{
    for(const width of [320,390,768,1440]){
     const page=await browser.newPage({viewport:{width,height:844},reducedMotion:'reduce'});
     const errors=[];page.on('pageerror',e=>errors.push(String(e)));page.on('response',r=>{if(r.status()>=400)errors.push(r.status()+' '+r.url())});
-    await page.route('**/*',r=>r.request().url().startsWith(url)?r.continue():r.abort());
+    await page.route('**/*',r=>r.request().url().startsWith(url)?r.continue():r.request().url().startsWith('https://www.youtube-nocookie.com/embed/')?r.fulfill({status:200,contentType:'text/html',body:'<!doctype html><title>Test embed</title>'}):r.abort());
     const path='/'+prefix+'collaboration/';
     assert.equal((await page.goto(url+path)).status(),200);
     assert.equal(await page.locator('html').getAttribute('lang'),lang);
@@ -38,11 +38,12 @@ try{
     assert.equal(await page.locator('.collab-review-stars').count(),4);
     assert.equal(await page.locator('.collab-proof-strip strong').allTextContents().then(a=>a.join('|')),'10+|73|47|100%');
     assert.equal(await page.locator('.collab-rating strong').textContent(),'4.99 / 5');
-    assert.equal(await page.locator('.collab-showreel, video').count(),0);
+    assert.equal(await page.locator('.collab-showreel').count(),0);
     assert.equal(await page.locator('#work .collab-case').count(),2);
     assert.equal(await page.locator('#work .collab-digital').count(),2);
-    assert.deepEqual(await page.locator('.collab-demo-links a').evaluateAll(els=>els.map(e=>e.getAttribute('href'))),['https://www.youtube.com/watch?v=6zYmD7kdd5s','https://www.youtube.com/watch?v=HdMlgAPcyjs']);
-    assert.equal(await page.locator('.collab-demo-links a[target=_blank][rel~=noopener]').count(),2);
+    assert.deepEqual(await page.locator('.collab-demo-links iframe').evaluateAll(els=>els.map(e=>e.getAttribute('src'))),['https://www.youtube-nocookie.com/embed/6zYmD7kdd5s','https://www.youtube-nocookie.com/embed/HdMlgAPcyjs']);
+    assert.equal(await page.locator('.collab-demo-links iframe[loading=lazy][allowfullscreen]').count(),2);
+    assert(await page.locator('.collab-demo-links iframe').evaluateAll(els=>els.every(e=>Math.abs(e.getBoundingClientRect().width/e.getBoundingClientRect().height-16/9)<.01)));
     assert(await page.locator('.collab-demo-links').isVisible());
     assert(await page.locator('#work .collab-case-brand').isVisible());
     assert.equal(await page.locator('.collab-gift, img[src*=essence-gift-certificate]').count(),0);
@@ -50,6 +51,11 @@ try{
     assert.deepEqual(await page.locator('.collab-brand-grid img').evaluateAll(els=>els.map(e=>e.getAttribute('src'))),['/collaboration/media/concept-delina.webp','/collaboration/media/concept-althair.webp','/collaboration/media/concept-apple-brandy.webp','/collaboration/media/composite-oud-wood.webp']);
     assert.equal(await page.locator('.collab-photo-grid figure').count(),4);
     assert.equal(await page.locator('.collab-gallery-heading').count(),2);
+    assert.equal(await page.locator('video.collab-film-video[controls][playsinline][preload=none]:not([autoplay])').count(),1);
+    assert.equal(await page.locator('.collab-film-video source').getAttribute('src'),'/collaboration/media/aldebaran.mp4');
+    assert.equal(await page.locator('.collab-film-video').getAttribute('poster'),'/collaboration/media/aldebaran-poster.webp');
+    assert.equal(await page.locator('a[href*="drive.google.com"]').count(),0);
+    assert(await page.locator('.collab-film-video').evaluate(e=>Math.abs(e.getBoundingClientRect().width/e.getBoundingClientRect().height-9/16)<.01));
     assert.deepEqual(await page.locator('.collab-photo-grid img').evaluateAll(els=>els.map(e=>e.getAttribute('src'))),['/collaboration/media/photo-blue-talisman.webp','/collaboration/media/photo-eladaria.webp','/collaboration/media/photo-ganymede.webp','/collaboration/media/photo-molecule-02.webp']);
     for(const img of await page.locator('main img').all()){
       await img.scrollIntoViewIfNeeded();
