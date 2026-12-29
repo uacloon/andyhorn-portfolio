@@ -10,8 +10,8 @@
 }
 
 .actogram-videos{margin-top:clamp(2.4rem,6vw,4.2rem)}
-.actogram-video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.4rem}
+.actogram-video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.4rem;max-width:53rem}
 .actogram-video-grid figure{min-width:0;margin:0}
 .actogram-video-grid figcaption{font-weight:670;margin-bottom:.55rem}
-.actogram-video-grid iframe{width:100%;height:auto;aspect-ratio:16/9;display:block;border:0;border-radius:.45rem;background:#080b12}
+.actogram-video-grid iframe{width:100%;max-width:26rem;height:auto;aspect-ratio:16/9;display:block;border:0;border-radius:.45rem;background:#080b12}
 @media(max-width:760px){.actogram-video-grid{grid-template-columns:minmax(0,1fr)}}

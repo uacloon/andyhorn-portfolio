@@ -44,6 +44,7 @@ try{
     assert.deepEqual(await page.locator('.collab-demo-links iframe').evaluateAll(els=>els.map(e=>e.getAttribute('src'))),['https://www.youtube-nocookie.com/embed/6zYmD7kdd5s','https://www.youtube-nocookie.com/embed/HdMlgAPcyjs']);
     assert.equal(await page.locator('.collab-demo-links iframe[loading=lazy][allowfullscreen]').count(),2);
     assert(await page.locator('.collab-demo-links iframe').evaluateAll(els=>els.every(e=>Math.abs(e.getBoundingClientRect().width/e.getBoundingClientRect().height-16/9)<.01)));
+    assert(await page.locator('.collab-demo-links iframe').evaluateAll(els=>els.every(e=>{const r=e.getBoundingClientRect(),p=e.parentElement.getBoundingClientRect();return r.width<=416.5&&r.left>=Math.max(0,p.left)-1&&r.right<=Math.min(innerWidth,p.right)+1})));
     assert(await page.locator('.collab-demo-links').isVisible());
     assert(await page.locator('#work .collab-case-brand').isVisible());
     assert.equal(await page.locator('.collab-gift, img[src*=essence-gift-certificate]').count(),0);
@@ -56,6 +57,7 @@ try{
     assert.equal(await page.locator('.collab-film-video').getAttribute('poster'),'/collaboration/media/aldebaran-poster.webp');
     assert.equal(await page.locator('a[href*="drive.google.com"]').count(),0);
     assert(await page.locator('.collab-film-video').evaluate(e=>Math.abs(e.getBoundingClientRect().width/e.getBoundingClientRect().height-9/16)<.01));
+    assert(await page.locator('.collab-film-video').evaluate(e=>{const r=e.getBoundingClientRect(),p=e.parentElement.getBoundingClientRect();return r.width<=216.5&&r.height<=innerHeight*.54+1&&r.left>=p.left-1&&r.right<=Math.min(innerWidth,p.right)+1}));
     assert.deepEqual(await page.locator('.collab-photo-grid img').evaluateAll(els=>els.map(e=>e.getAttribute('src'))),['/collaboration/media/photo-blue-talisman.webp','/collaboration/media/photo-eladaria.webp','/collaboration/media/photo-ganymede.webp','/collaboration/media/photo-molecule-02.webp']);
     for(const img of await page.locator('main img').all()){
       await img.scrollIntoViewIfNeeded();

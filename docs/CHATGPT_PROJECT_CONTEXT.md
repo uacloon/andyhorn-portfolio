@@ -1,3 +1,7 @@
+## 2026-12-29 — Compact inline video players
+
+Owner reported oversized players on desktop and mobile. Bound native vertical player to 216px and viewport-height cap, landscape embeds to 416px, add safe compact HTML fallback sizes and responsive inline bounds plus cache-versioned feature CSS. Preserve original media, native controls, lazy loading and 16:9 / 9:16 geometry. Assert each player fits its parent and viewport.
+
 ## 2026-12-29 — Aldebaran live-action product video
 
 Owner provided the Aldebaran video, filmed and edited without AI-generated imagery or graphic design. The owner then requested inline playback, not a Drive link. Converted the supplied MOV to H.264/AAC MP4 (1080 x 1920, 60 fps, 18.505 s), copied original AAC unchanged, generated a poster from an actual frame, and added a native controlled player. No original Drive permission or file change. Both Actogram videos use the official privacy-enhanced YouTube embedded players, lazy-loaded with no autoplay; both pages show the players directly, stacked on mobile and side by side on larger screens.

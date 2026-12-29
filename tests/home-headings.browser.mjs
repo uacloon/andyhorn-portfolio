@@ -44,6 +44,7 @@ try{
           assert.deepEqual(await page.locator('.actogram-video-grid iframe').evaluateAll(els=>els.map(e=>e.getAttribute('src'))),['https://www.youtube-nocookie.com/embed/6zYmD7kdd5s','https://www.youtube-nocookie.com/embed/HdMlgAPcyjs']);
           assert.equal(await page.locator('.actogram-video-grid iframe[loading=lazy][allowfullscreen]').count(),2);
           assert(await page.locator('.actogram-video-grid iframe').evaluateAll(els=>els.every(e=>Math.abs(e.getBoundingClientRect().width/e.getBoundingClientRect().height-16/9)<.01)));
+    assert(await page.locator('.actogram-video-grid iframe').evaluateAll(els=>els.every(e=>{const r=e.getBoundingClientRect(),p=e.parentElement.getBoundingClientRect();return r.width<=416.5&&r.left>=Math.max(0,p.left)-1&&r.right<=Math.min(innerWidth,p.right)+1})));
           assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),JSON.stringify({product:prefix,name,width}));
           assert.equal(await page.locator('iframe').count(),2);
           await page.close();console.log(name,prefix||'en',width,'PASS');
