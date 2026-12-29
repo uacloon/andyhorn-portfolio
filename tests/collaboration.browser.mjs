@@ -56,6 +56,8 @@ try{
       await img.evaluate(async e=>{for(let i=0;i<60;i++){if(e.complete&&e.naturalWidth>0)return;await new Promise(r=>setTimeout(r,50));}throw Error("Image not loaded: "+e.src);});
       assert(await img.evaluate(e=>e.naturalWidth>0&&e.naturalHeight>0));
     }
+    const mosaic=await page.locator('.collab-mosaic').evaluate(e=>{const [left,top,bottom]=e.querySelectorAll('figure');const rect=x=>x.getBoundingClientRect();const l=rect(left),t=rect(top),b=rect(bottom),m=rect(e);return{left:l.width,right:t.width,gapX:t.left-l.right,gapY:b.top-t.bottom,ratio:m.width/m.height,topRatio:t.width/t.height,bottomRatio:b.width/b.height,topNative:top.querySelector('img').naturalWidth/top.querySelector('img').naturalHeight,bottomNative:bottom.querySelector('img').naturalWidth/bottom.querySelector('img').naturalHeight,leftBottom:Math.abs(l.bottom-b.bottom)}});
+    assert(mosaic.right>mosaic.left&&mosaic.gapX<=6&&mosaic.gapY<=6&&Math.abs(mosaic.gapX-mosaic.gapY)<=1&&Math.abs(mosaic.topRatio-mosaic.topNative)<.02&&Math.abs(mosaic.bottomRatio-mosaic.bottomNative)<.02&&mosaic.leftBottom<=1&&mosaic.ratio>=1&&mosaic.ratio<=1.35,JSON.stringify({name,lang,width,mosaic}));
     const actogramArt=await page.locator('.collab-digital-art--actogram img').evaluate(e=>({w:e.getBoundingClientRect().width,h:e.getBoundingClientRect().height,parentW:e.parentElement.getBoundingClientRect().width,parentH:e.parentElement.getBoundingClientRect().height,natural:e.naturalWidth/e.naturalHeight}));
     assert(Math.abs(actogramArt.w-actogramArt.parentW)<=1&&Math.abs(actogramArt.h-actogramArt.parentH)<=1&&Math.abs(actogramArt.w/actogramArt.h-actogramArt.natural)<.01,JSON.stringify({name,lang,width,actogramArt}));
     await page.evaluate(()=>window.scrollTo(0,0));

@@ -1,3 +1,7 @@
+## 2026-12-29 — Compact collaboration hero mosaic
+
+Owner requested larger right-hand images, minimal spacing, and a compact composition. Right column is now wider than the left and uses the natural aspect ratios of both images, so there are no letterbox bars; the large left image fills the combined height. No asset replacements.
+
 ## 2026-12-29 — Actogram video links
 
 Added two owner-supplied YouTube links (demonstration and explanation) to the collaboration card. No embedded player, automatic playback or third-party requests from the page; case study remains available. The Actogram artwork now uses its native proportions and fills the complete card width without green sidebars, stretching or cropping.
