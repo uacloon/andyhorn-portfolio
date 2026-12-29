@@ -48,14 +48,18 @@ body.collaboration{--paper:#f4f1e9;--ink:#1d2927;--muted:#50615a;--line:#cbd1c5;
 .collaboration .collab-case-title{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.15rem;align-items:end;margin-bottom:1.3rem}
 .collaboration .collab-case-title .collab-kicker{margin-bottom:.65rem}
 .collaboration .collab-case-title>p{color:var(--muted);font-size:.99rem;line-height:1.55;max-width:52ch}
-.collaboration .collab-brand-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem}
+.collaboration .collab-gallery-heading{display:grid;gap:.3rem;margin:1.4rem 0 .75rem}
+.collaboration .collab-gallery-heading h4{font:600 clamp(1.05rem,2vw,1.3rem)/1.25 var(--sans);margin:0}
+.collaboration .collab-gallery-heading p{font-size:.87rem;color:var(--muted);margin:0;line-height:1.45}
+.collaboration .collab-photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+.collaboration .collab-photo-grid figure{min-width:0;margin:0;background:#f5f4ee;overflow:hidden}
+.collaboration .collab-photo-grid img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;background:#18231f}
+.collaboration .collab-photo-grid figcaption{padding:.65rem .8rem;font-size:.88rem;font-weight:650;line-height:1.4}
+@media(max-width:620px){.collaboration .collab-photo-grid{gap:.5rem}.collaboration .collab-photo-grid figcaption{padding:.5rem;font-size:.76rem}.collaboration .collab-gallery-heading{margin:1.15rem 0 .6rem}}
+.collaboration .collab-brand-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.6rem}
 .collaboration .collab-brand-grid figure{overflow:hidden;background:#f5f4ee;display:flex;flex-direction:column}
-.collaboration .collab-brand-grid img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.collaboration .collab-brand-grid img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;background:#18231f}
 .collaboration .collab-brand-grid figcaption{padding:.65rem .8rem;font-size:.82rem;font-weight:650}
-.collaboration .collab-brand-grid .collab-story{grid-column:3;grid-row:1/3}
-.collaboration .collab-story{align-self:start}.collaboration .collab-story img{aspect-ratio:9/16;height:auto;flex:none;object-fit:contain;background:#101512}
-.collaboration .collab-gift{grid-column:1/3}
-.collaboration .collab-gift img{height:auto;aspect-ratio:2.2;object-fit:contain;background:#faf6ef}
 .collaboration .collab-tags{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.8rem}
 .collaboration .collab-tags span{border:1px solid #9dab9e;border-radius:100px;font-size:.76rem;padding:.25rem .7rem;color:#365046;font-weight:640}
 .collaboration .collab-commercial-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem}
@@ -131,9 +135,6 @@ body.collaboration{--paper:#f4f1e9;--ink:#1d2927;--muted:#50615a;--line:#cbd1c5;
  .collaboration .collab-number{font-size:2.35rem}
  .collaboration .collab-case-title,.collaboration .collab-digital-grid,.collaboration .collab-reviews,.collaboration .collab-final-inner{grid-template-columns:1fr}
  .collaboration .collab-brand-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
- .collaboration .collab-brand-grid .collab-story{grid-column:auto;grid-row:auto}
- .collaboration .collab-brand-grid .collab-gift{grid-column:auto}
- .collaboration .collab-brand-grid .collab-gift img,.collaboration .collab-story img{aspect-ratio:1;object-fit:contain;height:auto}
  .collaboration .collab-brand-grid figcaption{padding:.55rem;font-size:.75rem}
  .collaboration .collab-commercial-grid{grid-template-columns:1fr}
  .collaboration .collab-commercial-grid img{aspect-ratio:auto;max-height:420px;object-fit:contain}
@@ -149,16 +150,10 @@ body.collaboration{--paper:#f4f1e9;--ink:#1d2927;--muted:#50615a;--line:#cbd1c5;
 @media(max-width:360px){.collaboration .collab-actions{display:grid;justify-items:start}.collaboration .collab-hero h1{font-size:2.6rem}.collaboration .collab-proof-strip strong{font-size:2.25rem}}
 @media(prefers-reduced-motion:reduce){.collaboration .collab-button,.collaboration .collab-mosaic img{transition:none}.collaboration .collab-button:hover,.collaboration .collab-mosaic figure:hover img{transform:none}}
 
-.collaboration .collab-showreel{margin:0 0 clamp(1.8rem,4vw,3.3rem);background:var(--night);color:var(--cream);display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,.65fr);align-items:center;gap:1rem}
-.collaboration .collab-showreel video{width:100%;height:auto;display:block;aspect-ratio:16/9;background:var(--night)}
-.collaboration .collab-showreel figcaption{display:grid;gap:.6rem;padding:1rem 1.5rem 1rem .5rem}
-.collaboration .collab-showreel figcaption strong{font:400 clamp(1.4rem,2.65vw,2.25rem)/1.1 var(--serif);letter-spacing:-.05em}
-.collaboration .collab-showreel figcaption span{font-size:.9rem;color:#cbdccb;line-height:1.5}
-@media(max-width:620px){.collaboration .collab-showreel{grid-template-columns:1fr;gap:0}.collaboration .collab-showreel figcaption{padding:.75rem 1rem 1rem}}
 
 .collaboration .collab-mosaic figure:not(.collab-mosaic-main) img{object-fit:contain;background:#20362e}
 .collaboration .collab-digital-art img{object-fit:contain}
 
-@media(max-width:620px){.collaboration header .wrap{row-gap:0;padding-block:.3rem}.collaboration header nav{gap:.7rem}.collaboration header nav a{font-size:.83rem}.collaboration .collab-hero{padding-top:1.75rem}.collaboration .collab-hero .collab-kicker{margin-bottom:1rem}.collaboration .collab-lead{margin-top:1rem;font-size:1rem;line-height:1.52}.collaboration .collab-actions{margin-top:1.1rem;gap:.3rem .65rem}.collaboration .collab-actions .collab-button{font-size:.9rem;padding:.62rem .78rem;min-height:46px;gap:.6rem}.collaboration .collab-actions .collab-text-link{font-size:.87rem}.collaboration .collab-note{margin-top:.65rem;font-size:.78rem}.collaboration .collab-hero-grid{gap:1.25rem}.collaboration .collab-story{align-self:stretch}}
+@media(max-width:620px){.collaboration header .wrap{row-gap:0;padding-block:.3rem}.collaboration header nav{gap:.7rem}.collaboration header nav a{font-size:.83rem}.collaboration .collab-hero{padding-top:1.75rem}.collaboration .collab-hero .collab-kicker{margin-bottom:1rem}.collaboration .collab-lead{margin-top:1rem;font-size:1rem;line-height:1.52}.collaboration .collab-actions{margin-top:1.1rem;gap:.3rem .65rem}.collaboration .collab-actions .collab-button{font-size:.9rem;padding:.62rem .78rem;min-height:46px;gap:.6rem}.collaboration .collab-actions .collab-text-link{font-size:.87rem}.collaboration .collab-note{margin-top:.65rem;font-size:.78rem}.collaboration .collab-hero-grid{gap:1.25rem}}
 
 @media(min-width:901px){.collaboration .collab-hero h1{font-size:clamp(3.25rem,5.2vw,6.1rem);max-width:none;text-wrap:normal}}

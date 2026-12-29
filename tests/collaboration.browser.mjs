@@ -38,8 +38,16 @@ try{
     assert.equal(await page.locator('.collab-review-stars').count(),4);
     assert.equal(await page.locator('.collab-proof-strip strong').allTextContents().then(a=>a.join('|')),'10+|73|47|100%');
     assert.equal(await page.locator('.collab-rating strong').textContent(),'4.99 / 5');
-    assert.equal(await page.locator('video[controls][muted][playsinline]').count(),1);
-    assert(await page.locator('video source').getAttribute('src'));
+    assert.equal(await page.locator('.collab-showreel, video').count(),0);
+    assert.equal(await page.locator('#work .collab-case').count(),2);
+    assert.equal(await page.locator('#work .collab-digital').count(),2);
+    assert(await page.locator('#work .collab-case-brand').isVisible());
+    assert.equal(await page.locator('.collab-gift, img[src*=essence-gift-certificate]').count(),0);
+    assert.equal(await page.locator('.collab-brand-grid figure').count(),4);
+    assert.deepEqual(await page.locator('.collab-brand-grid img').evaluateAll(els=>els.map(e=>e.getAttribute('src'))),['/collaboration/media/concept-delina.webp','/collaboration/media/concept-althair.webp','/collaboration/media/concept-apple-brandy.webp','/collaboration/media/composite-oud-wood.webp']);
+    assert.equal(await page.locator('.collab-photo-grid figure').count(),4);
+    assert.equal(await page.locator('.collab-gallery-heading').count(),2);
+    assert.deepEqual(await page.locator('.collab-photo-grid img').evaluateAll(els=>els.map(e=>e.getAttribute('src'))),['/collaboration/media/photo-blue-talisman.webp','/collaboration/media/photo-eladaria.webp','/collaboration/media/photo-ganymede.webp','/collaboration/media/photo-molecule-02.webp']);
     for(const img of await page.locator('main img').all()){
       await img.scrollIntoViewIfNeeded();
       await img.evaluate(async e=>{for(let i=0;i<60;i++){if(e.complete&&e.naturalWidth>0)return;await new Promise(r=>setTimeout(r,50));}throw Error("Image not loaded: "+e.src);});

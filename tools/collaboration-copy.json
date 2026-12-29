@@ -245,11 +245,11 @@
     "cnr": "Sadržaj za brend · Aktuelni projekat",
     "de": "Markencontent · Laufendes Projekt"
   },
-  "Visual concepts for a fragrance business in Montenegro: product imagery, campaign design, social content and printed brand materials.": {
-    "ru": "Визуальные концепции для парфюмерного бизнеса в Черногории: изображения продуктов, дизайн кампаний, контент для соцсетей и печатные материалы бренда.",
-    "uk": "Візуальні концепції для парфумерного бізнесу в Чорногорії: зображення продуктів, дизайн кампаній, контент для соцмереж і друковані матеріали бренду.",
-    "cnr": "Vizuelni koncepti za parfimerijski biznis u Crnoj Gori: vizuali proizvoda, dizajn kampanja, sadržaj za društvene mreže i štampani materijali brenda.",
-    "de": "Visuelle Konzepte für ein Parfümgeschäft in Montenegro: Produktbilder, Kampagnendesign, Social-Media-Inhalte und gedruckte Markenmaterialien."
+  "Visual concepts for a fragrance business in Montenegro: product imagery, campaign design and social content.": {
+    "ru": "Визуальные концепции для парфюмерного бизнеса в Черногории: изображения продуктов, дизайн кампаний и контент для соцсетей.",
+    "uk": "Візуальні концепції для парфумерного бізнесу в Чорногорії: зображення продуктів, дизайн кампаній і контент для соцмереж.",
+    "cnr": "Vizuelni koncepti za parfimerijski biznis u Crnoj Gori: vizuali proizvoda, dizajn kampanja i sadržaj za društvene mreže.",
+    "de": "Visuelle Konzepte für ein Parfümgeschäft in Montenegro: Produktbilder, Kampagnendesign und Social-Media-Inhalte."
   },
   "Blue fragrance bottle surrounded by vibrant citrus fruit": {
     "ru": "Синий флакон аромата в окружении ярких цитрусовых",
@@ -604,5 +604,125 @@
     "uk": "Роботи",
     "cnr": "Radovi",
     "de": "Arbeiten"
+  },
+"Original product photography": {
+    "ru": "Авторская предметная съёмка",
+    "uk": "Авторська предметна зйомка",
+    "cnr": "Autorska fotografija proizvoda",
+    "de": "Eigene Produktfotografie"
+  },
+  "Photographed for Essence Parf, not AI-generated.": {
+    "ru": "Реальные фотографии для Essence Parf, без генерации ИИ.",
+    "uk": "Реальні фотографії для Essence Parf, без генерації ШІ.",
+    "cnr": "Stvarne fotografije za Essence Parf, ne AI-generisane.",
+    "de": "Für Essence Parf fotografiert, nicht KI-generiert."
+  },
+  "Visual concepts and social content": {
+    "ru": "Визуальные концепции и контент для соцсетей",
+    "uk": "Візуальні концепції та контент для соцмереж",
+    "cnr": "Vizuelni koncepti i sadržaj za društvene mreže",
+    "de": "Visuelle Konzepte und Social-Media-Inhalte"
+  },
+  "Blue Talisman bottle photographed against dark ripples and reflections": {
+    "ru": "Флакон Blue Talisman на фоне тёмной воды и отражений",
+    "uk": "Флакон Blue Talisman на тлі темної води та віддзеркалень",
+    "cnr": "Bočica Blue Talisman na tamnoj vodi s odsjajima",
+    "de": "Blue Talisman Flakon mit dunklen Wasserreflexen"
+  },
+  "Pink Eladaria bottle with a rose on sunlit fabric": {
+    "ru": "Розовый флакон Eladaria с розой на освещённой солнцем ткани",
+    "uk": "Рожевий флакон Eladaria з трояндою на освітленій сонцем тканині",
+    "cnr": "Ružičasta bočica Eladaria s ružom na osunčanoj tkanini",
+    "de": "Rosa Eladaria Flakon mit einer Rose auf sonnenbeschienenem Stoff"
+  },
+  "Ganymede bottle in the pocket of a leather garment": {
+    "ru": "Флакон Ganymede в кармане кожаной одежды",
+    "uk": "Флакон Ganymede у кишені шкіряного одягу",
+    "cnr": "Bočica Ganymede u džepu kožne odjeće",
+    "de": "Ganymede Flakon in der Tasche eines Lederkleidungsstücks"
+  },
+  "Molecule 02 bottle photographed with water and glass reflections": {
+    "ru": "Флакон Molecule 02 с отражениями воды и стекла",
+    "uk": "Флакон Molecule 02 з віддзеркаленнями води та скла",
+    "cnr": "Bočica Molecule 02 s odsjajima vode i stakla",
+    "de": "Molecule 02 Flakon mit Wasser- und Glasreflexen"
+  },
+  "Ex Nihilo · Blue Talisman": {
+    "ru": "Ex Nihilo · Blue Talisman",
+    "uk": "Ex Nihilo · Blue Talisman",
+    "cnr": "Ex Nihilo · Blue Talisman",
+    "de": "Ex Nihilo · Blue Talisman"
+  },
+  "Creed · Eladaria": {
+    "ru": "Creed · Eladaria",
+    "uk": "Creed · Eladaria",
+    "cnr": "Creed · Eladaria",
+    "de": "Creed · Eladaria"
+  },
+  "Marc-Antoine Barrois · Ganymede": {
+    "ru": "Marc-Antoine Barrois · Ganymede",
+    "uk": "Marc-Antoine Barrois · Ganymede",
+    "cnr": "Marc-Antoine Barrois · Ganymede",
+    "de": "Marc-Antoine Barrois · Ganymede"
+  },
+  "Escentric Molecules · Molecule 02": {
+    "ru": "Escentric Molecules · Molecule 02",
+    "uk": "Escentric Molecules · Molecule 02",
+    "cnr": "Escentric Molecules · Molecule 02",
+    "de": "Escentric Molecules · Molecule 02"
+  },
+"AI imagery and compositing": {
+    "ru": "AI-визуализация и композитинг",
+    "uk": "ШІ-візуалізація та композитинг",
+    "cnr": "AI vizualizacija i kompoziting",
+    "de": "KI-Visualisierung und Compositing"
+  },
+  "Pink Delina fragrance concept with peonies": {
+    "ru": "Розовая композиция Delina с пионами",
+    "uk": "Рожева композиція Delina з півоніями",
+    "cnr": "Ružičasti koncept mirisa Delina s božurima",
+    "de": "Rosa Delina Duftkonzept mit Pfingstrosen"
+  },
+  "Amber fragrance bottle in a citrus blossom concept": {
+    "ru": "Янтарный флакон в композиции с цветами цитрусовых",
+    "uk": "Бурштиновий флакон у композиції з квітами цитрусових",
+    "cnr": "Bočica jantarne boje u konceptu s cvjetovima citrusa",
+    "de": "Bernsteinfarbener Flakon in einem Zitrusblütenkonzept"
+  },
+  "Apple Brandy fragrance concept with splashing amber liquid and apples": {
+    "ru": "Композиция Apple Brandy с брызгами янтарной жидкости и яблоками",
+    "uk": "Композиція Apple Brandy з бризками бурштинової рідини та яблуками",
+    "cnr": "Koncept Apple Brandy s prskanjem jantarne tečnosti i jabukama",
+    "de": "Apple Brandy Konzept mit bernsteinfarbenen Flüssigkeitsspritzern und Äpfeln"
+  },
+  "Oud Wood bottle composited into a textured woodland scene": {
+    "ru": "Флакон Oud Wood в композитной сцене с древесными фактурами",
+    "uk": "Флакон Oud Wood у композитній сцені з деревними фактурами",
+    "cnr": "Bočica Oud Wood uklopljena u scenu s teksturama drveta",
+    "de": "Oud Wood Flakon in einer komponierten Szene mit Holztexturen"
+  },
+  "Delina · AI-generated": {
+    "ru": "Delina · AI-генерация",
+    "uk": "Delina · ШІ-генерація",
+    "cnr": "Delina · AI generisanje",
+    "de": "Delina · KI-generiert"
+  },
+  "Citrus concept · AI-generated": {
+    "ru": "Цитрусовая композиция · AI-генерация",
+    "uk": "Цитрусова композиція · ШІ-генерація",
+    "cnr": "Citrusni koncept · AI generisanje",
+    "de": "Zitruskonzept · KI-generiert"
+  },
+  "Apple Brandy · AI-generated": {
+    "ru": "Apple Brandy · AI-генерация",
+    "uk": "Apple Brandy · ШІ-генерація",
+    "cnr": "Apple Brandy · AI generisanje",
+    "de": "Apple Brandy · KI-generiert"
+  },
+  "Oud Wood · Compositing": {
+    "ru": "Oud Wood · композитинг",
+    "uk": "Oud Wood · композитинг",
+    "cnr": "Oud Wood · kompoziting",
+    "de": "Oud Wood · Compositing"
   }
 }

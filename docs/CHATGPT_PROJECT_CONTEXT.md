@@ -1,3 +1,7 @@
+## 2026-12-29 — Remove collaboration montage
+
+Owner requested removing the portfolio montage because it weakens the professional impression. Removed the video figure and its styles in every locale. Preserved the selected-work heading, case studies, reviews and navigation. Also removed the gift-certificate example and its print-specific description from Essence Parf as requested. The original media files remain available for future reuse. Added four owner-supplied real photographs (Blue Talisman, Eladaria, Ganymede, Molecule 02) as a distinct original-photography gallery above four new owner-selected visual concepts (Delina, citrus fragrance, Apple Brandy marked AI-generated; Oud Wood marked compositing). Replaced the previous concept examples. Optimized WebP files without crop or retouching; no claim that concept images are photographs.
+
 ## 2026-12-27 — Collaboration contact/footer refinement
 
 Owner feedback: bottom contact button too heavy and footer feels disjointed. Replaced only the lower button with a compact outlined pill, grouped the brand and tagline in a coherent dark footer with a subtle separator and aligned home link. Portfolio and existing hero unchanged pending owner curation. Build 35 pages; 40 Chromium/WebKit cases passed, including localized contact and home href, touch target, footer and responsive layouts. Visually reviewed Russian mobile and desktop.
