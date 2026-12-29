@@ -36,8 +36,10 @@ body.home{--paper:#f3f3ef;--ink:#1c201e;--muted:#4a514d;--line:#cacfc8;--moss:#4
 .home .service+.service{border-left:var(--rule)}
 .home .service h3{text-wrap:pretty}
 .home .service .example{margin-top:.9rem}
+.home h1,.home h2,.home h3{hyphens:none;overflow-wrap:break-word;word-break:normal}
 .home .approach{background:#e6eae3}
 .home .approach .pair{gap:clamp(2rem,10vw,10rem)}
+@media(min-width:761px){.home .approach .pair{grid-template-columns:minmax(0,1.1fr) minmax(0,1.3fr);gap:clamp(2rem,7vw,7rem)}}
 .home .faq{border:0}
 .home .contact{border-radius:0;background:#dfe9de;color:var(--ink);padding:clamp(1.65rem,4vw,3.3rem)}
 .home .contact p:not(.eyebrow),.home .contact .eyebrow{color:var(--moss)}

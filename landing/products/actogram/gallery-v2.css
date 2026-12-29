@@ -8,3 +8,9 @@
   .actogram-gallery .actogram-gallery-grid{gap:1rem .75rem;margin-top:1rem}
   .actogram-gallery .actogram-gallery-grid a{font-size:.875rem;line-height:1.35}
 }
+
+.actogram-video-links{gap:.7rem 1.2rem}
+.actogram-video-links a{gap:.45em;flex-wrap:wrap;max-width:100%;line-height:1.35}
+.actogram-video-links .button{background:#dcead4;border-color:#dcead4;color:#151c18}
+.actogram-video-links .button:hover{background:#f2f7ed}
+.actogram-video-links .plain{color:#f7f7ef}

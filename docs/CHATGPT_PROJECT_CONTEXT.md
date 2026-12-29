@@ -1,3 +1,11 @@
+## 2026-12-29 — Actogram detail-page videos
+
+The owner asked for the same demonstration and explanation URLs on the dedicated Actogram page. Added both in the hero with localized labels and no embedded player or autoplay.
+
+## 2026-12-29 — Homepage heading word wrapping
+
+Disabled automatic hyphenation in homepage headings and kept only emergency wrapping for overlong words. The Russian approach heading now breaks between whole words, not after a syllable.
+
 ## 2026-12-29 — Compact collaboration hero mosaic
 
 Owner requested larger right-hand images, minimal spacing, and a compact composition. Right column is now wider than the left and uses the natural aspect ratios of both images, so there are no letterbox bars; the large left image fills the combined height. No asset replacements.
