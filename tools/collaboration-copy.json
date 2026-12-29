@@ -724,5 +724,17 @@
     "uk": "Oud Wood · композитинг",
     "cnr": "Oud Wood · kompoziting",
     "de": "Oud Wood · Compositing"
+  },
+"Watch the demo": {
+    "ru": "Посмотреть демонстрацию",
+    "uk": "Переглянути демонстрацію",
+    "cnr": "Pogledajte demonstraciju",
+    "de": "Demo ansehen"
+  },
+  "Watch the explanation": {
+    "ru": "Краткое объяснение",
+    "uk": "Коротке пояснення",
+    "cnr": "Kratko objašnjenje",
+    "de": "Kurze Erklärung"
   }
 }

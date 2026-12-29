@@ -21,7 +21,7 @@ await mkdir('test-results/collaboration',{recursive:true});
 try{
  for(const [name,engine] of [['Chromium',chromium],['WebKit',webkit]]){
   const browser=await engine.launch();
-  try{for(const [prefix,lang] of locales){
+  try{for(const [prefix,lang] of locales.filter(([,lang])=>!process.env.COLLAB_TEST_LOCALE||lang===process.env.COLLAB_TEST_LOCALE)){
    for(const width of [320,390,768,1440]){
     const page=await browser.newPage({viewport:{width,height:844},reducedMotion:'reduce'});
     const errors=[];page.on('pageerror',e=>errors.push(String(e)));page.on('response',r=>{if(r.status()>=400)errors.push(r.status()+' '+r.url())});
@@ -41,6 +41,9 @@ try{
     assert.equal(await page.locator('.collab-showreel, video').count(),0);
     assert.equal(await page.locator('#work .collab-case').count(),2);
     assert.equal(await page.locator('#work .collab-digital').count(),2);
+    assert.deepEqual(await page.locator('.collab-demo-links a').evaluateAll(els=>els.map(e=>e.getAttribute('href'))),['https://www.youtube.com/watch?v=6zYmD7kdd5s','https://www.youtube.com/watch?v=HdMlgAPcyjs']);
+    assert.equal(await page.locator('.collab-demo-links a[target=_blank][rel~=noopener]').count(),2);
+    assert(await page.locator('.collab-demo-links').isVisible());
     assert(await page.locator('#work .collab-case-brand').isVisible());
     assert.equal(await page.locator('.collab-gift, img[src*=essence-gift-certificate]').count(),0);
     assert.equal(await page.locator('.collab-brand-grid figure').count(),4);
@@ -53,6 +56,8 @@ try{
       await img.evaluate(async e=>{for(let i=0;i<60;i++){if(e.complete&&e.naturalWidth>0)return;await new Promise(r=>setTimeout(r,50));}throw Error("Image not loaded: "+e.src);});
       assert(await img.evaluate(e=>e.naturalWidth>0&&e.naturalHeight>0));
     }
+    const actogramArt=await page.locator('.collab-digital-art--actogram img').evaluate(e=>({w:e.getBoundingClientRect().width,h:e.getBoundingClientRect().height,parentW:e.parentElement.getBoundingClientRect().width,parentH:e.parentElement.getBoundingClientRect().height,natural:e.naturalWidth/e.naturalHeight}));
+    assert(Math.abs(actogramArt.w-actogramArt.parentW)<=1&&Math.abs(actogramArt.h-actogramArt.parentH)<=1&&Math.abs(actogramArt.w/actogramArt.h-actogramArt.natural)<.01,JSON.stringify({name,lang,width,actogramArt}));
     await page.evaluate(()=>window.scrollTo(0,0));
     const overflow=await page.evaluate(()=>({wide:document.documentElement.scrollWidth-innerWidth,els:[...document.querySelectorAll('main *,header *,footer *')].filter(e=>e.getBoundingClientRect().right>innerWidth+1||e.getBoundingClientRect().left<-1).filter(e=>getComputedStyle(e).position!=='absolute').slice(0,6).map(e=>e.className||e.tagName)}));
     assert(overflow.wide<=1,JSON.stringify({name,lang,width,overflow}));

@@ -1,3 +1,7 @@
+## 2026-12-29 — Actogram video links
+
+Added two owner-supplied YouTube links (demonstration and explanation) to the collaboration card. No embedded player, automatic playback or third-party requests from the page; case study remains available. The Actogram artwork now uses its native proportions and fills the complete card width without green sidebars, stretching or cropping.
+
 ## 2026-12-29 — Remove collaboration montage
 
 Owner requested removing the portfolio montage because it weakens the professional impression. Removed the video figure and its styles in every locale. Preserved the selected-work heading, case studies, reviews and navigation. Also removed the gift-certificate example and its print-specific description from Essence Parf as requested. The original media files remain available for future reuse. Added four owner-supplied real photographs (Blue Talisman, Eladaria, Ganymede, Molecule 02) as a distinct original-photography gallery above four new owner-selected visual concepts (Delina, citrus fragrance, Apple Brandy marked AI-generated; Oud Wood marked compositing). Replaced the previous concept examples. Optimized WebP files without crop or retouching; no claim that concept images are photographs.
